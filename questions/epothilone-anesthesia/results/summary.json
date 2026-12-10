@@ -1,0 +1,351 @@
+{
+  "verdict": {
+    "verdict_code": "inconsistent_opposite_directions_and_confounded",
+    "sign_consistent_across_epothilones": false,
+    "pooled_RE_g_N16": -1.7,
+    "pooled_RE_ci95_N16": [
+      -5.1,
+      1.71
+    ],
+    "pooled_RE_p_N16": 0.3284,
+    "heterogeneity_I2_pct": 96.3,
+    "heterogeneity_Q": 53.82,
+    "epod_vs_vinblastine_ec50_ratio": 1.014,
+    "khan_post_slope_matches_tol_slope": true
+  },
+  "khan2024_tolerance_audit": {
+    "inferred_sd_diff_s": 36.32,
+    "inferred_se_diff_s": 12.84,
+    "post_epoB_slope_equals_tol_post_pause_slope": true,
+    "tol_early_vs_late_equals_headline_69s": true,
+    "scenarios": [
+      {
+        "scenario": "Zero tolerance (authors' null)",
+        "slope_s_d": 0.0,
+        "effective_days": 11.0,
+        "predicted_tolerance_s": 0.0,
+        "pct_of_69s_explained": 0.0,
+        "residual_epoB_s": 69.0,
+        "residual_d": 1.9,
+        "residual_t": 5.37,
+        "residual_p_two_sided": 0.001
+      },
+      {
+        "scenario": "Tolerance group pre-pause slope (0.97 s/d, mean t=11 d)",
+        "slope_s_d": 0.97,
+        "effective_days": 11.0,
+        "predicted_tolerance_s": 10.7,
+        "pct_of_69s_explained": 15.5,
+        "residual_epoB_s": 58.3,
+        "residual_d": 1.61,
+        "residual_t": 4.54,
+        "residual_p_two_sided": 0.0027
+      },
+      {
+        "scenario": "Authors' 2-day slope (2.5 s/d, mean t=11 d)",
+        "slope_s_d": 2.5,
+        "effective_days": 11.0,
+        "predicted_tolerance_s": 27.5,
+        "pct_of_69s_explained": 39.9,
+        "residual_epoB_s": 41.5,
+        "residual_d": 1.14,
+        "residual_t": 3.23,
+        "residual_p_two_sided": 0.0144
+      },
+      {
+        "scenario": "Authors' own reported 2-day projection (40 s)",
+        "slope_s_d": 3.64,
+        "effective_days": 11.0,
+        "predicted_tolerance_s": 40.0,
+        "pct_of_69s_explained": 58.0,
+        "residual_epoB_s": 29.0,
+        "residual_d": 0.8,
+        "residual_t": 2.26,
+        "residual_p_two_sided": 0.0584
+      },
+      {
+        "scenario": "Tolerance post-pause slope (4.5 s/d at 2.65 d int, mean t=11 d)",
+        "slope_s_d": 4.5,
+        "effective_days": 11.0,
+        "predicted_tolerance_s": 49.5,
+        "pct_of_69s_explained": 71.7,
+        "residual_epoB_s": 19.5,
+        "residual_d": 0.54,
+        "residual_t": 1.52,
+        "residual_p_two_sided": 0.1726
+      },
+      {
+        "scenario": "Tolerance post-pause slope (4.5 s/d, end-of-window t=16 d)",
+        "slope_s_d": 4.5,
+        "effective_days": 16.0,
+        "predicted_tolerance_s": 72.0,
+        "pct_of_69s_explained": 104.3,
+        "residual_epoB_s": -3.0,
+        "residual_d": -0.08,
+        "residual_t": -0.23,
+        "residual_p_two_sided": 0.8219
+      },
+      {
+        "scenario": "Tolerance group observed early-vs-late shift (69 s)",
+        "slope_s_d": 6.27,
+        "effective_days": 11.0,
+        "predicted_tolerance_s": 69.0,
+        "pct_of_69s_explained": 100.0,
+        "residual_epoB_s": 0.0,
+        "residual_d": 0.0,
+        "residual_t": 0.0,
+        "residual_p_two_sided": 1.0
+      }
+    ]
+  },
+  "li2025_arms": [
+    {
+      "drug": "Epothilone D",
+      "mechanism": "brain_penetrant_MT_stabilizer",
+      "bbb": "high",
+      "n_drug": 12,
+      "n_sal": 12,
+      "ec50_drug": 0.75,
+      "ec50_sal": 0.97,
+      "pct_shift": -22.7,
+      "direction": "sensitization (leftward)",
+      "cohens_d": -8.84,
+      "hedges_g": -8.54,
+      "se_g": 1.298,
+      "var_g": 1.6845,
+      "ind_p": 0.08,
+      "emerg_p": 0.09,
+      "blood_gas_changed": true,
+      "weight_changed": false
+    },
+    {
+      "drug": "Paclitaxel",
+      "mechanism": "poor_BBB_MT_stabilizer",
+      "bbb": "low",
+      "n_drug": 11,
+      "n_sal": 12,
+      "ec50_drug": 1.05,
+      "ec50_sal": 0.98,
+      "pct_shift": 7.1,
+      "direction": "resistance (rightward)",
+      "cohens_d": 3.65,
+      "hedges_g": 3.52,
+      "se_g": 0.666,
+      "var_g": 0.4438,
+      "ind_p": 0.5,
+      "emerg_p": 0.3,
+      "blood_gas_changed": false,
+      "weight_changed": true
+    },
+    {
+      "drug": "Vinblastine",
+      "mechanism": "MT_destabilizer",
+      "bbb": "low",
+      "n_drug": 11,
+      "n_sal": 12,
+      "ec50_drug": 0.74,
+      "ec50_sal": 0.98,
+      "pct_shift": -24.5,
+      "direction": "sensitization (leftward)",
+      "cohens_d": -15.65,
+      "hedges_g": -15.08,
+      "se_g": 2.262,
+      "var_g": 5.1189,
+      "ind_p": 0.03,
+      "emerg_p": 0.001,
+      "blood_gas_changed": false,
+      "weight_changed": false
+    },
+    {
+      "drug": "Morphine",
+      "mechanism": "opioid_comparator",
+      "bbb": "high",
+      "n_drug": 11,
+      "n_sal": 12,
+      "ec50_drug": 1.16,
+      "ec50_sal": 0.97,
+      "pct_shift": 19.6,
+      "direction": "resistance (rightward)",
+      "cohens_d": 15.21,
+      "hedges_g": 14.66,
+      "se_g": 2.201,
+      "var_g": 4.8439,
+      "ind_p": 0.003,
+      "emerg_p": 0.02,
+      "blood_gas_changed": false,
+      "weight_changed": true
+    }
+  ],
+  "meta_analysis": {
+    "studies_primary_N16": [
+      {
+        "study": "Khan et al. 2024 (eNeuro)",
+        "drug": "Epothilone B",
+        "species": "Rat",
+        "endpoint": "4% iso LORR latency",
+        "design": "before-after (no concurrent control)",
+        "g": 1.69,
+        "se_g": 0.55
+      },
+      {
+        "study": "Li et al. 2025 (BMC Anesth.)",
+        "drug": "Epothilone D",
+        "species": "Mouse",
+        "endpoint": "steady-state iso LORR EC50",
+        "design": "randomized concurrent control",
+        "g": -8.54,
+        "se_g": 1.3
+      },
+      {
+        "study": "Huang et al. 2026 (Neuropharm.)",
+        "drug": "Epothilone B",
+        "species": "Mouse",
+        "endpoint": "iso LORR latency (day 1)",
+        "design": "within-subject",
+        "g": 0.76,
+        "se_g": 0.28
+      }
+    ],
+    "meta_brain_penetrant_sensitivity": [
+      {
+        "huang_assumed_N": 8,
+        "huang_g": 0.71,
+        "k_studies": 3,
+        "pooled_g_RE": -1.76,
+        "se_RE": 1.87,
+        "ci95_RE": [
+          -5.44,
+          1.91
+        ],
+        "z_RE": -0.94,
+        "p_RE": 0.3464,
+        "cochran_Q": 53.46,
+        "df_Q": 2,
+        "p_Q": 2.4643263374866086e-12,
+        "I2_pct": 96.3,
+        "tau2": 9.86
+      },
+      {
+        "huang_assumed_N": 12,
+        "huang_g": 0.74,
+        "k_studies": 3,
+        "pooled_g_RE": -1.72,
+        "se_RE": 1.79,
+        "ci95_RE": [
+          -5.22,
+          1.78
+        ],
+        "z_RE": -0.96,
+        "p_RE": 0.3349,
+        "cochran_Q": 53.68,
+        "df_Q": 2,
+        "p_Q": 2.2048253962365247e-12,
+        "I2_pct": 96.3,
+        "tau2": 8.91
+      },
+      {
+        "huang_assumed_N": 16,
+        "huang_g": 0.76,
+        "k_studies": 3,
+        "pooled_g_RE": -1.7,
+        "se_RE": 1.74,
+        "ci95_RE": [
+          -5.1,
+          1.71
+        ],
+        "z_RE": -0.98,
+        "p_RE": 0.3284,
+        "cochran_Q": 53.82,
+        "df_Q": 2,
+        "p_Q": 2.0598906252966553e-12,
+        "I2_pct": 96.3,
+        "tau2": 8.4
+      },
+      {
+        "huang_assumed_N": 24,
+        "huang_g": 0.77,
+        "k_studies": 3,
+        "pooled_g_RE": -1.67,
+        "se_RE": 1.68,
+        "ci95_RE": [
+          -4.97,
+          1.63
+        ],
+        "z_RE": -0.99,
+        "p_RE": 0.3212,
+        "cochran_Q": 53.98,
+        "df_Q": 2,
+        "p_Q": 1.9027339706424273e-12,
+        "I2_pct": 96.3,
+        "tau2": 7.87
+      }
+    ],
+    "meta_brain_penetrant_primary_N16": {
+      "huang_assumed_N": 16,
+      "huang_g": 0.76,
+      "k_studies": 3,
+      "pooled_g_RE": -1.7,
+      "se_RE": 1.74,
+      "ci95_RE": [
+        -5.1,
+        1.71
+      ],
+      "z_RE": -0.98,
+      "p_RE": 0.3284,
+      "cochran_Q": 53.82,
+      "df_Q": 2,
+      "p_Q": 2.0598906252966553e-12,
+      "I2_pct": 96.3,
+      "tau2": 8.4
+    },
+    "meta_brain_penetrant_khan_tol_adjusted": {
+      "k_studies": 3,
+      "pooled_g_RE": -1.84,
+      "se_RE": 1.37,
+      "ci95_RE": [
+        -4.53,
+        0.85
+      ],
+      "z_RE": -1.34,
+      "p_RE": 0.1798,
+      "cochran_Q": 49.6,
+      "df_Q": 2,
+      "p_Q": 1.698840360414742e-11,
+      "I2_pct": 96.0,
+      "tau2": 5.1
+    },
+    "meta_all4_stabilizers_incl_paclitaxel": {
+      "k_studies": 4,
+      "pooled_g_RE": -0.33,
+      "se_RE": 1.4,
+      "ci95_RE": [
+        -3.07,
+        2.4
+      ],
+      "z_RE": -0.24,
+      "p_RE": 0.811,
+      "cochran_Q": 70.6,
+      "df_Q": 3,
+      "p_Q": 3.18204818387693e-15,
+      "I2_pct": 95.8,
+      "tau2": 7.21
+    },
+    "emerson2013_tadpoles_context": {
+      "1AMA_EpoD": {
+        "ctrl_pct": 58.8,
+        "drug_pct": 22.2,
+        "fisher_p": 0.0409
+      },
+      "1AMA_Disco": {
+        "ctrl_pct": 58.8,
+        "drug_pct": 18.5,
+        "fisher_p": 0.0094
+      },
+      "1AZA_EpoD": {
+        "ctrl_pct": 62.5,
+        "drug_pct": 34.8,
+        "fisher_p": 0.1122
+      }
+    }
+  }
+}
