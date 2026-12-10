@@ -1,0 +1,5045 @@
+{
+  "verdict": {
+    "verdict_code": "docking_cannot_resolve_chirality_even_on_gabaa",
+    "stage1_gabaa_chirality_gate_passed": false,
+    "vina_6x3v_etomidate_deltaB": 0.106,
+    "vina_9ynn_nidradine_deltaB": -0.146,
+    "vinardo_6x3v_etomidate_deltaB": 0.561,
+    "vinardo_9ynn_nidradine_deltaB": 0.006,
+    "vina_tubulin_1jff_wins_of_6": 3,
+    "vina_tubulin_1jff_mean_deltaB": 0.243,
+    "vinardo_tubulin_1jff_wins_of_6": 2,
+    "vinardo_tubulin_1jff_mean_deltaB": -0.383
+  },
+  "redocking_validation": {
+    "vina": {
+      "6X3V_R_etomidate_centroid_err_A": 1.01,
+      "9YNN_S_nidradine_centroid_err_A": 0.24,
+      "6X3T_propofol_centroid_err_A": 0.75
+    },
+    "vinardo": {
+      "6X3V_R_etomidate_centroid_err_A": 0.35,
+      "9YNN_S_nidradine_centroid_err_A": 0.31,
+      "6X3T_propofol_centroid_err_A": 0.28
+    }
+  },
+  "summary_by_scorer_target": {
+    "vina": {
+      "gabaa_6x3v": {
+        "pairs": {
+          "etomidate": {
+            "B_active": 7.032,
+            "B_inactive": 6.926,
+            "delta_B": 0.106,
+            "active_wins": true
+          },
+          "nidradine": {
+            "B_active": 7.907,
+            "B_inactive": 7.181,
+            "delta_B": 0.726,
+            "active_wins": true
+          },
+          "alphaxalone": {
+            "B_active": 5.498,
+            "B_inactive": 4.061,
+            "delta_B": 1.437,
+            "active_wins": true
+          },
+          "allopregnanolone": {
+            "B_active": 5.328,
+            "B_inactive": 7.506,
+            "delta_B": -2.178,
+            "active_wins": false
+          },
+          "ketamine": {
+            "B_active": 7.277,
+            "B_inactive": 7.223,
+            "delta_B": 0.054,
+            "active_wins": true
+          },
+          "thiopental": {
+            "B_active": 7.004,
+            "B_inactive": 7.191,
+            "delta_B": -0.187,
+            "active_wins": false
+          }
+        },
+        "active_wins_of_6": 4,
+        "mean_delta_B_kcal": -0.007,
+        "propofol_minus_26dtbp": 0.353,
+        "propofol_minus_24dtbp": -1.157,
+        "picrotoxinin_B": 5.917,
+        "size_bias_rho": -0.312,
+        "size_bias_p": 0.23897
+      },
+      "gabaa_9ynn": {
+        "pairs": {
+          "etomidate": {
+            "B_active": 7.609,
+            "B_inactive": 7.688,
+            "delta_B": -0.079,
+            "active_wins": false
+          },
+          "nidradine": {
+            "B_active": 9.353,
+            "B_inactive": 9.499,
+            "delta_B": -0.146,
+            "active_wins": false
+          },
+          "alphaxalone": {
+            "B_active": 8.421,
+            "B_inactive": 8.229,
+            "delta_B": 0.192,
+            "active_wins": true
+          },
+          "allopregnanolone": {
+            "B_active": 7.853,
+            "B_inactive": 8.907,
+            "delta_B": -1.054,
+            "active_wins": false
+          },
+          "ketamine": {
+            "B_active": 7.829,
+            "B_inactive": 7.293,
+            "delta_B": 0.536,
+            "active_wins": true
+          },
+          "thiopental": {
+            "B_active": 7.45,
+            "B_inactive": 6.716,
+            "delta_B": 0.734,
+            "active_wins": true
+          }
+        },
+        "active_wins_of_6": 3,
+        "mean_delta_B_kcal": 0.031,
+        "propofol_minus_26dtbp": -0.701,
+        "propofol_minus_24dtbp": -0.79,
+        "picrotoxinin_B": 5.267,
+        "size_bias_rho": 0.616,
+        "size_bias_p": 0.01112
+      },
+      "gabaa_6x3t": {
+        "pairs": {
+          "etomidate": {
+            "B_active": 7.448,
+            "B_inactive": 7.291,
+            "delta_B": 0.157,
+            "active_wins": true
+          },
+          "nidradine": {
+            "B_active": 7.897,
+            "B_inactive": 7.81,
+            "delta_B": 0.087,
+            "active_wins": true
+          },
+          "alphaxalone": {
+            "B_active": 5.522,
+            "B_inactive": 6.029,
+            "delta_B": -0.507,
+            "active_wins": false
+          },
+          "allopregnanolone": {
+            "B_active": 6.75,
+            "B_inactive": 7.038,
+            "delta_B": -0.288,
+            "active_wins": false
+          },
+          "ketamine": {
+            "B_active": 7.55,
+            "B_inactive": 7.692,
+            "delta_B": -0.142,
+            "active_wins": false
+          },
+          "thiopental": {
+            "B_active": 6.718,
+            "B_inactive": 6.964,
+            "delta_B": -0.246,
+            "active_wins": false
+          }
+        },
+        "active_wins_of_6": 2,
+        "mean_delta_B_kcal": -0.157,
+        "propofol_minus_26dtbp": 0.152,
+        "propofol_minus_24dtbp": 0.148,
+        "picrotoxinin_B": 7.411,
+        "size_bias_rho": -0.178,
+        "size_bias_p": 0.50846
+      },
+      "tubulin_1jff": {
+        "pairs": {
+          "etomidate": {
+            "B_active": 6.56,
+            "B_inactive": 6.723,
+            "delta_B": -0.163,
+            "active_wins": false
+          },
+          "nidradine": {
+            "B_active": 8.766,
+            "B_inactive": 8.162,
+            "delta_B": 0.604,
+            "active_wins": true
+          },
+          "alphaxalone": {
+            "B_active": 9.233,
+            "B_inactive": 7.643,
+            "delta_B": 1.59,
+            "active_wins": true
+          },
+          "allopregnanolone": {
+            "B_active": 8.333,
+            "B_inactive": 9.047,
+            "delta_B": -0.714,
+            "active_wins": false
+          },
+          "ketamine": {
+            "B_active": 6.958,
+            "B_inactive": 6.702,
+            "delta_B": 0.256,
+            "active_wins": true
+          },
+          "thiopental": {
+            "B_active": 6.548,
+            "B_inactive": 6.664,
+            "delta_B": -0.116,
+            "active_wins": false
+          }
+        },
+        "active_wins_of_6": 3,
+        "mean_delta_B_kcal": 0.243,
+        "propofol_minus_26dtbp": -0.285,
+        "propofol_minus_24dtbp": -1.277,
+        "picrotoxinin_B": 6.688,
+        "size_bias_rho": 0.787,
+        "size_bias_p": 0.0003
+      },
+      "tubulin_4i4t": {
+        "pairs": {
+          "etomidate": {
+            "B_active": 0.373,
+            "B_inactive": 0.169,
+            "delta_B": 0.204,
+            "active_wins": true
+          },
+          "nidradine": {
+            "B_active": 0.407,
+            "B_inactive": 0.383,
+            "delta_B": 0.024,
+            "active_wins": true
+          },
+          "alphaxalone": {
+            "B_active": 0.421,
+            "B_inactive": 0.471,
+            "delta_B": -0.05,
+            "active_wins": false
+          },
+          "allopregnanolone": {
+            "B_active": 0.4,
+            "B_inactive": 0.412,
+            "delta_B": -0.012,
+            "active_wins": false
+          },
+          "ketamine": {
+            "B_active": 0.266,
+            "B_inactive": 0.247,
+            "delta_B": 0.019,
+            "active_wins": true
+          },
+          "thiopental": {
+            "B_active": 0.191,
+            "B_inactive": 0.198,
+            "delta_B": -0.007,
+            "active_wins": false
+          }
+        },
+        "active_wins_of_6": 3,
+        "mean_delta_B_kcal": 0.03,
+        "propofol_minus_26dtbp": -0.019,
+        "propofol_minus_24dtbp": -0.141,
+        "picrotoxinin_B": 0.501,
+        "size_bias_rho": 0.747,
+        "size_bias_p": 0.00089
+      },
+      "albumin_1e7b": {
+        "pairs": {
+          "etomidate": {
+            "B_active": -0.0,
+            "B_inactive": -0.0,
+            "delta_B": 0.0,
+            "active_wins": false
+          },
+          "nidradine": {
+            "B_active": 0.003,
+            "B_inactive": 0.003,
+            "delta_B": 0.0,
+            "active_wins": false
+          },
+          "alphaxalone": {
+            "B_active": -0.0,
+            "B_inactive": 0.004,
+            "delta_B": -0.004,
+            "active_wins": false
+          },
+          "allopregnanolone": {
+            "B_active": 0.004,
+            "B_inactive": 0.004,
+            "delta_B": 0.0,
+            "active_wins": false
+          },
+          "ketamine": {
+            "B_active": -0.0,
+            "B_inactive": -0.0,
+            "delta_B": 0.0,
+            "active_wins": false
+          },
+          "thiopental": {
+            "B_active": -0.0,
+            "B_inactive": -0.0,
+            "delta_B": 0.0,
+            "active_wins": false
+          }
+        },
+        "active_wins_of_6": 0,
+        "mean_delta_B_kcal": -0.001,
+        "propofol_minus_26dtbp": 0.004,
+        "propofol_minus_24dtbp": 0.004,
+        "picrotoxinin_B": -0.0,
+        "size_bias_rho": 0.42,
+        "size_bias_p": 0.10554
+      },
+      "lysozyme_1dpx": {
+        "pairs": {
+          "etomidate": {
+            "B_active": 6.037,
+            "B_inactive": 5.527,
+            "delta_B": 0.51,
+            "active_wins": true
+          },
+          "nidradine": {
+            "B_active": 7.295,
+            "B_inactive": 6.978,
+            "delta_B": 0.317,
+            "active_wins": true
+          },
+          "alphaxalone": {
+            "B_active": 7.15,
+            "B_inactive": 7.329,
+            "delta_B": -0.179,
+            "active_wins": false
+          },
+          "allopregnanolone": {
+            "B_active": 7.001,
+            "B_inactive": 8.322,
+            "delta_B": -1.321,
+            "active_wins": false
+          },
+          "ketamine": {
+            "B_active": 6.031,
+            "B_inactive": 5.659,
+            "delta_B": 0.372,
+            "active_wins": true
+          },
+          "thiopental": {
+            "B_active": 5.164,
+            "B_inactive": 5.245,
+            "delta_B": -0.081,
+            "active_wins": false
+          }
+        },
+        "active_wins_of_6": 3,
+        "mean_delta_B_kcal": -0.064,
+        "propofol_minus_26dtbp": -0.196,
+        "propofol_minus_24dtbp": -0.375,
+        "picrotoxinin_B": 6.047,
+        "size_bias_rho": 0.803,
+        "size_bias_p": 0.00018
+      }
+    },
+    "vinardo": {
+      "gabaa_6x3v": {
+        "pairs": {
+          "etomidate": {
+            "B_active": 5.785,
+            "B_inactive": 5.224,
+            "delta_B": 0.561,
+            "active_wins": true
+          },
+          "nidradine": {
+            "B_active": 5.632,
+            "B_inactive": 5.372,
+            "delta_B": 0.26,
+            "active_wins": true
+          },
+          "alphaxalone": {
+            "B_active": 3.261,
+            "B_inactive": 3.003,
+            "delta_B": 0.258,
+            "active_wins": true
+          },
+          "allopregnanolone": {
+            "B_active": 2.898,
+            "B_inactive": 3.923,
+            "delta_B": -1.025,
+            "active_wins": false
+          },
+          "ketamine": {
+            "B_active": 5.612,
+            "B_inactive": 5.462,
+            "delta_B": 0.15,
+            "active_wins": true
+          },
+          "thiopental": {
+            "B_active": 5.575,
+            "B_inactive": 5.642,
+            "delta_B": -0.067,
+            "active_wins": false
+          }
+        },
+        "active_wins_of_6": 4,
+        "mean_delta_B_kcal": 0.023,
+        "propofol_minus_26dtbp": 1.09,
+        "propofol_minus_24dtbp": -0.585,
+        "picrotoxinin_B": 3.198,
+        "size_bias_rho": -0.625,
+        "size_bias_p": 0.0097
+      },
+      "gabaa_9ynn": {
+        "pairs": {
+          "etomidate": {
+            "B_active": 5.715,
+            "B_inactive": 5.863,
+            "delta_B": -0.148,
+            "active_wins": false
+          },
+          "nidradine": {
+            "B_active": 5.959,
+            "B_inactive": 5.953,
+            "delta_B": 0.006,
+            "active_wins": true
+          },
+          "alphaxalone": {
+            "B_active": 3.466,
+            "B_inactive": 2.871,
+            "delta_B": 0.595,
+            "active_wins": true
+          },
+          "allopregnanolone": {
+            "B_active": 3.911,
+            "B_inactive": 3.222,
+            "delta_B": 0.689,
+            "active_wins": true
+          },
+          "ketamine": {
+            "B_active": 5.785,
+            "B_inactive": 5.884,
+            "delta_B": -0.099,
+            "active_wins": false
+          },
+          "thiopental": {
+            "B_active": 5.363,
+            "B_inactive": 5.271,
+            "delta_B": 0.092,
+            "active_wins": true
+          }
+        },
+        "active_wins_of_6": 4,
+        "mean_delta_B_kcal": 0.189,
+        "propofol_minus_26dtbp": -0.41,
+        "propofol_minus_24dtbp": -0.742,
+        "picrotoxinin_B": 1.629,
+        "size_bias_rho": -0.59,
+        "size_bias_p": 0.01606
+      },
+      "gabaa_6x3t": {
+        "pairs": {
+          "etomidate": {
+            "B_active": 5.772,
+            "B_inactive": 5.46,
+            "delta_B": 0.312,
+            "active_wins": true
+          },
+          "nidradine": {
+            "B_active": 5.725,
+            "B_inactive": 5.567,
+            "delta_B": 0.158,
+            "active_wins": true
+          },
+          "alphaxalone": {
+            "B_active": 4.639,
+            "B_inactive": 4.538,
+            "delta_B": 0.101,
+            "active_wins": true
+          },
+          "allopregnanolone": {
+            "B_active": 3.375,
+            "B_inactive": 3.77,
+            "delta_B": -0.395,
+            "active_wins": false
+          },
+          "ketamine": {
+            "B_active": 5.73,
+            "B_inactive": 5.835,
+            "delta_B": -0.105,
+            "active_wins": false
+          },
+          "thiopental": {
+            "B_active": 5.296,
+            "B_inactive": 5.253,
+            "delta_B": 0.043,
+            "active_wins": true
+          }
+        },
+        "active_wins_of_6": 4,
+        "mean_delta_B_kcal": 0.019,
+        "propofol_minus_26dtbp": 1.038,
+        "propofol_minus_24dtbp": 0.749,
+        "picrotoxinin_B": 4.048,
+        "size_bias_rho": -0.62,
+        "size_bias_p": 0.01039
+      },
+      "tubulin_1jff": {
+        "pairs": {
+          "etomidate": {
+            "B_active": 4.762,
+            "B_inactive": 4.646,
+            "delta_B": 0.116,
+            "active_wins": true
+          },
+          "nidradine": {
+            "B_active": 5.158,
+            "B_inactive": 4.986,
+            "delta_B": 0.172,
+            "active_wins": true
+          },
+          "alphaxalone": {
+            "B_active": 4.39,
+            "B_inactive": 4.901,
+            "delta_B": -0.511,
+            "active_wins": false
+          },
+          "allopregnanolone": {
+            "B_active": 4.235,
+            "B_inactive": 5.257,
+            "delta_B": -1.022,
+            "active_wins": false
+          },
+          "ketamine": {
+            "B_active": 4.312,
+            "B_inactive": 4.672,
+            "delta_B": -0.36,
+            "active_wins": false
+          },
+          "thiopental": {
+            "B_active": 4.194,
+            "B_inactive": 4.884,
+            "delta_B": -0.69,
+            "active_wins": false
+          }
+        },
+        "active_wins_of_6": 2,
+        "mean_delta_B_kcal": -0.383,
+        "propofol_minus_26dtbp": 0.16,
+        "propofol_minus_24dtbp": -0.52,
+        "picrotoxinin_B": 3.637,
+        "size_bias_rho": 0.146,
+        "size_bias_p": 0.59021
+      },
+      "tubulin_4i4t": {
+        "pairs": {
+          "etomidate": {
+            "B_active": 0.083,
+            "B_inactive": 0.394,
+            "delta_B": -0.311,
+            "active_wins": false
+          },
+          "nidradine": {
+            "B_active": 0.43,
+            "B_inactive": 0.171,
+            "delta_B": 0.259,
+            "active_wins": true
+          },
+          "alphaxalone": {
+            "B_active": 0.223,
+            "B_inactive": 0.392,
+            "delta_B": -0.169,
+            "active_wins": false
+          },
+          "allopregnanolone": {
+            "B_active": 0.384,
+            "B_inactive": 0.422,
+            "delta_B": -0.038,
+            "active_wins": false
+          },
+          "ketamine": {
+            "B_active": 0.124,
+            "B_inactive": 0.133,
+            "delta_B": -0.009,
+            "active_wins": false
+          },
+          "thiopental": {
+            "B_active": 0.101,
+            "B_inactive": 0.167,
+            "delta_B": -0.066,
+            "active_wins": false
+          }
+        },
+        "active_wins_of_6": 1,
+        "mean_delta_B_kcal": -0.056,
+        "propofol_minus_26dtbp": -0.005,
+        "propofol_minus_24dtbp": 0.003,
+        "picrotoxinin_B": 0.376,
+        "size_bias_rho": 0.653,
+        "size_bias_p": 0.00611
+      },
+      "albumin_1e7b": {
+        "pairs": {
+          "etomidate": {
+            "B_active": -0.0,
+            "B_inactive": -0.0,
+            "delta_B": 0.0,
+            "active_wins": false
+          },
+          "nidradine": {
+            "B_active": -0.0,
+            "B_inactive": -0.0,
+            "delta_B": 0.0,
+            "active_wins": false
+          },
+          "alphaxalone": {
+            "B_active": -0.0,
+            "B_inactive": -0.0,
+            "delta_B": 0.0,
+            "active_wins": false
+          },
+          "allopregnanolone": {
+            "B_active": -0.0,
+            "B_inactive": -0.0,
+            "delta_B": 0.0,
+            "active_wins": false
+          },
+          "ketamine": {
+            "B_active": -0.0,
+            "B_inactive": -0.0,
+            "delta_B": 0.0,
+            "active_wins": false
+          },
+          "thiopental": {
+            "B_active": -0.0,
+            "B_inactive": -0.0,
+            "delta_B": 0.0,
+            "active_wins": false
+          }
+        },
+        "active_wins_of_6": 0,
+        "mean_delta_B_kcal": 0.0,
+        "propofol_minus_26dtbp": 0.0,
+        "propofol_minus_24dtbp": 0.0,
+        "picrotoxinin_B": -0.0,
+        "size_bias_rho": null,
+        "size_bias_p": null
+      },
+      "lysozyme_1dpx": {
+        "pairs": {
+          "etomidate": {
+            "B_active": 4.787,
+            "B_inactive": 4.1,
+            "delta_B": 0.687,
+            "active_wins": true
+          },
+          "nidradine": {
+            "B_active": 5.226,
+            "B_inactive": 5.021,
+            "delta_B": 0.205,
+            "active_wins": true
+          },
+          "alphaxalone": {
+            "B_active": 4.999,
+            "B_inactive": 4.761,
+            "delta_B": 0.238,
+            "active_wins": true
+          },
+          "allopregnanolone": {
+            "B_active": 4.997,
+            "B_inactive": 5.496,
+            "delta_B": -0.499,
+            "active_wins": false
+          },
+          "ketamine": {
+            "B_active": 4.143,
+            "B_inactive": 4.186,
+            "delta_B": -0.043,
+            "active_wins": false
+          },
+          "thiopental": {
+            "B_active": 3.95,
+            "B_inactive": 3.778,
+            "delta_B": 0.172,
+            "active_wins": true
+          }
+        },
+        "active_wins_of_6": 4,
+        "mean_delta_B_kcal": 0.127,
+        "propofol_minus_26dtbp": 0.067,
+        "propofol_minus_24dtbp": 0.149,
+        "picrotoxinin_B": 3.191,
+        "size_bias_rho": 0.547,
+        "size_bias_p": 0.02824
+      }
+    }
+  },
+  "raw_scores": [
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "R_etomidate",
+      "dG": -7.032,
+      "B": 7.032
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "S_etomidate",
+      "dG": -6.852,
+      "B": 6.852
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "S_nidradine",
+      "dG": -7.907,
+      "B": 7.907
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "R_nidradine",
+      "dG": -7.181,
+      "B": 7.181
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "alphaxalone",
+      "dG": -4.958,
+      "B": 4.958
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "delta16_alphaxalone",
+      "dG": -4.061,
+      "B": 4.061
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "allopregnanolone",
+      "dG": -5.328,
+      "B": 5.328
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "epiallopregnanolone",
+      "dG": -6.702,
+      "B": 6.702
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "S_ketamine",
+      "dG": -7.277,
+      "B": 7.277
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "R_ketamine",
+      "dG": -6.943,
+      "B": 6.943
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "S_thiopental",
+      "dG": -7.004,
+      "B": 7.004
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "R_thiopental",
+      "dG": -7.191,
+      "B": 7.191
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "propofol",
+      "dG": -6.671,
+      "B": 6.671
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "dtbp_26",
+      "dG": -6.122,
+      "B": 6.122
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "dtbp_24",
+      "dG": -6.565,
+      "B": 6.565
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "picrotoxinin",
+      "dG": -5.917,
+      "B": 5.917
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "R_etomidate",
+      "dG": -6.964,
+      "B": 6.964
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "S_etomidate",
+      "dG": -6.926,
+      "B": 6.926
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "S_nidradine",
+      "dG": -7.061,
+      "B": 7.061
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "R_nidradine",
+      "dG": -6.463,
+      "B": 6.463
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "alphaxalone",
+      "dG": -5.498,
+      "B": 5.498
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "delta16_alphaxalone",
+      "dG": -3.801,
+      "B": 3.801
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "allopregnanolone",
+      "dG": -5.226,
+      "B": 5.226
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "epiallopregnanolone",
+      "dG": -7.506,
+      "B": 7.506
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "S_ketamine",
+      "dG": -6.966,
+      "B": 6.966
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "R_ketamine",
+      "dG": -7.223,
+      "B": 7.223
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "S_thiopental",
+      "dG": -6.759,
+      "B": 6.759
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "R_thiopental",
+      "dG": -6.241,
+      "B": 6.241
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "propofol",
+      "dG": -6.413,
+      "B": 6.413
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "dtbp_26",
+      "dG": -6.318,
+      "B": 6.318
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "dtbp_24",
+      "dG": -7.828,
+      "B": 7.828
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "picrotoxinin",
+      "dG": -4.132,
+      "B": 4.132
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "R_etomidate",
+      "dG": -7.609,
+      "B": 7.609
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "S_etomidate",
+      "dG": -7.688,
+      "B": 7.688
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "S_nidradine",
+      "dG": -9.353,
+      "B": 9.353
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "R_nidradine",
+      "dG": -9.499,
+      "B": 9.499
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "alphaxalone",
+      "dG": -8.421,
+      "B": 8.421
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "delta16_alphaxalone",
+      "dG": -8.229,
+      "B": 8.229
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "allopregnanolone",
+      "dG": -7.853,
+      "B": 7.853
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "epiallopregnanolone",
+      "dG": -8.907,
+      "B": 8.907
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "S_ketamine",
+      "dG": -7.829,
+      "B": 7.829
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "R_ketamine",
+      "dG": -7.293,
+      "B": 7.293
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "S_thiopental",
+      "dG": -7.45,
+      "B": 7.45
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "R_thiopental",
+      "dG": -6.716,
+      "B": 6.716
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "propofol",
+      "dG": -7.036,
+      "B": 7.036
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "dtbp_26",
+      "dG": -7.737,
+      "B": 7.737
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "dtbp_24",
+      "dG": -7.826,
+      "B": 7.826
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "picrotoxinin",
+      "dG": -5.267,
+      "B": 5.267
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "R_etomidate",
+      "dG": -7.09,
+      "B": 7.09
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "S_etomidate",
+      "dG": -7.167,
+      "B": 7.167
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "S_nidradine",
+      "dG": -7.897,
+      "B": 7.897
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "R_nidradine",
+      "dG": -7.81,
+      "B": 7.81
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "alphaxalone",
+      "dG": -5.135,
+      "B": 5.135
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "delta16_alphaxalone",
+      "dG": -5.132,
+      "B": 5.132
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "allopregnanolone",
+      "dG": -6.75,
+      "B": 6.75
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "epiallopregnanolone",
+      "dG": -6.767,
+      "B": 6.767
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "S_ketamine",
+      "dG": -6.814,
+      "B": 6.814
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "R_ketamine",
+      "dG": -6.507,
+      "B": 6.507
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "S_thiopental",
+      "dG": -6.718,
+      "B": 6.718
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "R_thiopental",
+      "dG": -6.683,
+      "B": 6.683
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "propofol",
+      "dG": -6.821,
+      "B": 6.821
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "dtbp_26",
+      "dG": -7.019,
+      "B": 7.019
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "dtbp_24",
+      "dG": -7.023,
+      "B": 7.023
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "picrotoxinin",
+      "dG": -4.913,
+      "B": 4.913
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "R_etomidate",
+      "dG": -7.448,
+      "B": 7.448
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "S_etomidate",
+      "dG": -7.291,
+      "B": 7.291
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "S_nidradine",
+      "dG": -7.738,
+      "B": 7.738
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "R_nidradine",
+      "dG": -7.347,
+      "B": 7.347
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "alphaxalone",
+      "dG": -5.522,
+      "B": 5.522
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "delta16_alphaxalone",
+      "dG": -6.029,
+      "B": 6.029
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "allopregnanolone",
+      "dG": -6.227,
+      "B": 6.227
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "epiallopregnanolone",
+      "dG": -7.038,
+      "B": 7.038
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "S_ketamine",
+      "dG": -7.55,
+      "B": 7.55
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "R_ketamine",
+      "dG": -7.692,
+      "B": 7.692
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "S_thiopental",
+      "dG": -6.538,
+      "B": 6.538
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "R_thiopental",
+      "dG": -6.964,
+      "B": 6.964
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "propofol",
+      "dG": -7.171,
+      "B": 7.171
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "dtbp_26",
+      "dG": -6.367,
+      "B": 6.367
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "dtbp_24",
+      "dG": -6.674,
+      "B": 6.674
+    },
+    {
+      "sf": "vina",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "picrotoxinin",
+      "dG": -7.411,
+      "B": 7.411
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "R_etomidate",
+      "dG": -6.055,
+      "B": 6.055
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "S_etomidate",
+      "dG": -5.731,
+      "B": 5.731
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "S_nidradine",
+      "dG": -6.512,
+      "B": 6.512
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "R_nidradine",
+      "dG": -6.484,
+      "B": 6.484
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "alphaxalone",
+      "dG": -7.241,
+      "B": 7.241
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "delta16_alphaxalone",
+      "dG": -7.213,
+      "B": 7.213
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "allopregnanolone",
+      "dG": -7.074,
+      "B": 7.074
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "epiallopregnanolone",
+      "dG": -6.713,
+      "B": 6.713
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "S_ketamine",
+      "dG": -5.581,
+      "B": 5.581
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "R_ketamine",
+      "dG": -5.959,
+      "B": 5.959
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "S_thiopental",
+      "dG": -5.226,
+      "B": 5.226
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "R_thiopental",
+      "dG": -5.239,
+      "B": 5.239
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "propofol",
+      "dG": -5.14,
+      "B": 5.14
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "dtbp_26",
+      "dG": -5.131,
+      "B": 5.131
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "dtbp_24",
+      "dG": -5.425,
+      "B": 5.425
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "picrotoxinin",
+      "dG": -5.621,
+      "B": 5.621
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "R_etomidate",
+      "dG": -5.416,
+      "B": 5.416
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "S_etomidate",
+      "dG": -5.5,
+      "B": 5.5
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "S_nidradine",
+      "dG": -6.69,
+      "B": 6.69
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "R_nidradine",
+      "dG": 5.293,
+      "B": -5.293
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "alphaxalone",
+      "dG": -0.177,
+      "B": 0.177
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "delta16_alphaxalone",
+      "dG": 3.354,
+      "B": -3.354
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "allopregnanolone",
+      "dG": -6.601,
+      "B": 6.601
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "epiallopregnanolone",
+      "dG": -1.254,
+      "B": 1.254
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "S_ketamine",
+      "dG": -5.323,
+      "B": 5.323
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "R_ketamine",
+      "dG": -5.087,
+      "B": 5.087
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "S_thiopental",
+      "dG": -4.827,
+      "B": 4.827
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "R_thiopental",
+      "dG": -4.627,
+      "B": 4.627
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "propofol",
+      "dG": -4.949,
+      "B": 4.949
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "dtbp_26",
+      "dG": -5.185,
+      "B": 5.185
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "dtbp_24",
+      "dG": -4.969,
+      "B": 4.969
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "picrotoxinin",
+      "dG": 2.258,
+      "B": -2.258
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "R_etomidate",
+      "dG": -6.56,
+      "B": 6.56
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "S_etomidate",
+      "dG": -6.723,
+      "B": 6.723
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "S_nidradine",
+      "dG": -8.766,
+      "B": 8.766
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "R_nidradine",
+      "dG": -8.162,
+      "B": 8.162
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "alphaxalone",
+      "dG": -9.233,
+      "B": 9.233
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "delta16_alphaxalone",
+      "dG": -7.643,
+      "B": 7.643
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "allopregnanolone",
+      "dG": -8.333,
+      "B": 8.333
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "epiallopregnanolone",
+      "dG": -9.047,
+      "B": 9.047
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "S_ketamine",
+      "dG": -6.958,
+      "B": 6.958
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "R_ketamine",
+      "dG": -6.702,
+      "B": 6.702
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "S_thiopental",
+      "dG": -6.548,
+      "B": 6.548
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "R_thiopental",
+      "dG": -6.664,
+      "B": 6.664
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "propofol",
+      "dG": -6.083,
+      "B": 6.083
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "dtbp_26",
+      "dG": -6.368,
+      "B": 6.368
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "dtbp_24",
+      "dG": -7.36,
+      "B": 7.36
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "picrotoxinin",
+      "dG": -6.688,
+      "B": 6.688
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "R_etomidate",
+      "dG": -3.881,
+      "B": 3.881
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "S_etomidate",
+      "dG": -3.241,
+      "B": 3.241
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "S_nidradine",
+      "dG": 2.074,
+      "B": -2.074
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "R_nidradine",
+      "dG": 2.064,
+      "B": -2.064
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "alphaxalone",
+      "dG": 10.0,
+      "B": -10.0
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "delta16_alphaxalone",
+      "dG": 4.067,
+      "B": -4.067
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "allopregnanolone",
+      "dG": 4.813,
+      "B": -4.813
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "epiallopregnanolone",
+      "dG": 6.83,
+      "B": -6.83
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "S_ketamine",
+      "dG": -4.34,
+      "B": 4.34
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "R_ketamine",
+      "dG": -5.305,
+      "B": 5.305
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "S_thiopental",
+      "dG": -2.148,
+      "B": 2.148
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "R_thiopental",
+      "dG": -4.551,
+      "B": 4.551
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "propofol",
+      "dG": -5.824,
+      "B": 5.824
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "dtbp_26",
+      "dG": -5.386,
+      "B": 5.386
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "dtbp_24",
+      "dG": -4.986,
+      "B": 4.986
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "picrotoxinin",
+      "dG": 3.838,
+      "B": -3.838
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "R_etomidate",
+      "dG": -2.416,
+      "B": 2.416
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "S_etomidate",
+      "dG": -2.668,
+      "B": 2.668
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "S_nidradine",
+      "dG": 0.313,
+      "B": -0.313
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "R_nidradine",
+      "dG": -0.64,
+      "B": 0.64
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "alphaxalone",
+      "dG": 14.273,
+      "B": -14.273
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "delta16_alphaxalone",
+      "dG": 13.567,
+      "B": -13.567
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "allopregnanolone",
+      "dG": 12.635,
+      "B": -12.635
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "epiallopregnanolone",
+      "dG": 9.714,
+      "B": -9.714
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "S_ketamine",
+      "dG": -3.68,
+      "B": 3.68
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "R_ketamine",
+      "dG": -3.58,
+      "B": 3.58
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "S_thiopental",
+      "dG": -4.951,
+      "B": 4.951
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "R_thiopental",
+      "dG": -4.047,
+      "B": 4.047
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "propofol",
+      "dG": -3.488,
+      "B": 3.488
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "dtbp_26",
+      "dG": -0.25,
+      "B": 0.25
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "dtbp_24",
+      "dG": 2.145,
+      "B": -2.145
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "picrotoxinin",
+      "dG": -3.137,
+      "B": 3.137
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "R_etomidate",
+      "dG": -4.459,
+      "B": 4.459
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "S_etomidate",
+      "dG": -4.176,
+      "B": 4.176
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "S_nidradine",
+      "dG": -4.946,
+      "B": 4.946
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "R_nidradine",
+      "dG": -4.972,
+      "B": 4.972
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "alphaxalone",
+      "dG": -5.267,
+      "B": 5.267
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "delta16_alphaxalone",
+      "dG": -4.605,
+      "B": 4.605
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "allopregnanolone",
+      "dG": -5.439,
+      "B": 5.439
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "epiallopregnanolone",
+      "dG": -5.056,
+      "B": 5.056
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "S_ketamine",
+      "dG": -4.253,
+      "B": 4.253
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "R_ketamine",
+      "dG": -3.906,
+      "B": 3.906
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "S_thiopental",
+      "dG": -4.236,
+      "B": 4.236
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "R_thiopental",
+      "dG": -3.963,
+      "B": 3.963
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "propofol",
+      "dG": -4.342,
+      "B": 4.342
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "dtbp_26",
+      "dG": -3.803,
+      "B": 3.803
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "dtbp_24",
+      "dG": -3.575,
+      "B": 3.575
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "picrotoxinin",
+      "dG": -4.127,
+      "B": 4.127
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "R_etomidate",
+      "dG": -4.636,
+      "B": 4.636
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "S_etomidate",
+      "dG": -5.038,
+      "B": 5.038
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "S_nidradine",
+      "dG": -5.348,
+      "B": 5.348
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "R_nidradine",
+      "dG": -5.952,
+      "B": 5.952
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "alphaxalone",
+      "dG": -5.566,
+      "B": 5.566
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "delta16_alphaxalone",
+      "dG": -5.5,
+      "B": 5.5
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "allopregnanolone",
+      "dG": -5.264,
+      "B": 5.264
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "epiallopregnanolone",
+      "dG": -5.719,
+      "B": 5.719
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "S_ketamine",
+      "dG": -4.417,
+      "B": 4.417
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "R_ketamine",
+      "dG": -4.319,
+      "B": 4.319
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "S_thiopental",
+      "dG": -4.289,
+      "B": 4.289
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "R_thiopental",
+      "dG": -4.23,
+      "B": 4.23
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "propofol",
+      "dG": -4.464,
+      "B": 4.464
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "dtbp_26",
+      "dG": -4.653,
+      "B": 4.653
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "dtbp_24",
+      "dG": -4.391,
+      "B": 4.391
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "picrotoxinin",
+      "dG": -5.101,
+      "B": 5.101
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "R_etomidate",
+      "dG": 16.309,
+      "B": -16.309
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "S_etomidate",
+      "dG": 16.665,
+      "B": -16.665
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "S_nidradine",
+      "dG": 38.645,
+      "B": -38.645
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "R_nidradine",
+      "dG": 43.182,
+      "B": -43.182
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "alphaxalone",
+      "dG": 60.565,
+      "B": -60.565
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "delta16_alphaxalone",
+      "dG": 61.199,
+      "B": -61.199
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "allopregnanolone",
+      "dG": 62.094,
+      "B": -62.094
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "epiallopregnanolone",
+      "dG": 55.386,
+      "B": -55.386
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "S_ketamine",
+      "dG": 17.678,
+      "B": -17.678
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "R_ketamine",
+      "dG": 20.009,
+      "B": -20.009
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "S_thiopental",
+      "dG": 16.84,
+      "B": -16.84
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "R_thiopental",
+      "dG": 17.659,
+      "B": -17.659
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "propofol",
+      "dG": 10.382,
+      "B": -10.382
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "dtbp_26",
+      "dG": 19.185,
+      "B": -19.185
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "dtbp_24",
+      "dG": 18.619,
+      "B": -18.619
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "picrotoxinin",
+      "dG": 44.571,
+      "B": -44.571
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "R_etomidate",
+      "dG": -0.373,
+      "B": 0.373
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "S_etomidate",
+      "dG": -0.169,
+      "B": 0.169
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "S_nidradine",
+      "dG": -0.407,
+      "B": 0.407
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "R_nidradine",
+      "dG": -0.383,
+      "B": 0.383
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "alphaxalone",
+      "dG": -0.421,
+      "B": 0.421
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "delta16_alphaxalone",
+      "dG": -0.471,
+      "B": 0.471
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "allopregnanolone",
+      "dG": -0.4,
+      "B": 0.4
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "epiallopregnanolone",
+      "dG": -0.412,
+      "B": 0.412
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "S_ketamine",
+      "dG": -0.266,
+      "B": 0.266
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "R_ketamine",
+      "dG": -0.247,
+      "B": 0.247
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "S_thiopental",
+      "dG": -0.191,
+      "B": 0.191
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "R_thiopental",
+      "dG": -0.198,
+      "B": 0.198
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "propofol",
+      "dG": -0.225,
+      "B": 0.225
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "dtbp_26",
+      "dG": -0.244,
+      "B": 0.244
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "dtbp_24",
+      "dG": -0.366,
+      "B": 0.366
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "picrotoxinin",
+      "dG": -0.501,
+      "B": 0.501
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "R_etomidate",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "S_etomidate",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "S_nidradine",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "R_nidradine",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "alphaxalone",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "delta16_alphaxalone",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "allopregnanolone",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "epiallopregnanolone",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "S_ketamine",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "R_ketamine",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "S_thiopental",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "R_thiopental",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "propofol",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "dtbp_26",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "dtbp_24",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "picrotoxinin",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "R_etomidate",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "S_etomidate",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "S_nidradine",
+      "dG": -0.003,
+      "B": 0.003
+    },
+    {
+      "sf": "vina",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "R_nidradine",
+      "dG": -0.003,
+      "B": 0.003
+    },
+    {
+      "sf": "vina",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "alphaxalone",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "delta16_alphaxalone",
+      "dG": -0.004,
+      "B": 0.004
+    },
+    {
+      "sf": "vina",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "allopregnanolone",
+      "dG": -0.004,
+      "B": 0.004
+    },
+    {
+      "sf": "vina",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "epiallopregnanolone",
+      "dG": -0.004,
+      "B": 0.004
+    },
+    {
+      "sf": "vina",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "S_ketamine",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "R_ketamine",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "S_thiopental",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "R_thiopental",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "propofol",
+      "dG": -0.004,
+      "B": 0.004
+    },
+    {
+      "sf": "vina",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "dtbp_26",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "dtbp_24",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "picrotoxinin",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vina",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "R_etomidate",
+      "dG": -6.037,
+      "B": 6.037
+    },
+    {
+      "sf": "vina",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "S_etomidate",
+      "dG": -5.527,
+      "B": 5.527
+    },
+    {
+      "sf": "vina",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "S_nidradine",
+      "dG": -7.295,
+      "B": 7.295
+    },
+    {
+      "sf": "vina",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "R_nidradine",
+      "dG": -6.978,
+      "B": 6.978
+    },
+    {
+      "sf": "vina",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "alphaxalone",
+      "dG": -7.15,
+      "B": 7.15
+    },
+    {
+      "sf": "vina",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "delta16_alphaxalone",
+      "dG": -7.329,
+      "B": 7.329
+    },
+    {
+      "sf": "vina",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "allopregnanolone",
+      "dG": -7.001,
+      "B": 7.001
+    },
+    {
+      "sf": "vina",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "epiallopregnanolone",
+      "dG": -8.322,
+      "B": 8.322
+    },
+    {
+      "sf": "vina",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "S_ketamine",
+      "dG": -6.031,
+      "B": 6.031
+    },
+    {
+      "sf": "vina",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "R_ketamine",
+      "dG": -5.659,
+      "B": 5.659
+    },
+    {
+      "sf": "vina",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "S_thiopental",
+      "dG": -5.164,
+      "B": 5.164
+    },
+    {
+      "sf": "vina",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "R_thiopental",
+      "dG": -5.245,
+      "B": 5.245
+    },
+    {
+      "sf": "vina",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "propofol",
+      "dG": -5.544,
+      "B": 5.544
+    },
+    {
+      "sf": "vina",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "dtbp_26",
+      "dG": -5.74,
+      "B": 5.74
+    },
+    {
+      "sf": "vina",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "dtbp_24",
+      "dG": -5.919,
+      "B": 5.919
+    },
+    {
+      "sf": "vina",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "picrotoxinin",
+      "dG": -6.047,
+      "B": 6.047
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "R_etomidate",
+      "dG": -5.785,
+      "B": 5.785
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "S_etomidate",
+      "dG": -5.224,
+      "B": 5.224
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "S_nidradine",
+      "dG": -5.632,
+      "B": 5.632
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "R_nidradine",
+      "dG": -5.372,
+      "B": 5.372
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "alphaxalone",
+      "dG": -3.261,
+      "B": 3.261
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "delta16_alphaxalone",
+      "dG": -3.003,
+      "B": 3.003
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "allopregnanolone",
+      "dG": -2.636,
+      "B": 2.636
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "epiallopregnanolone",
+      "dG": -3.923,
+      "B": 3.923
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "S_ketamine",
+      "dG": -5.612,
+      "B": 5.612
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "R_ketamine",
+      "dG": -5.462,
+      "B": 5.462
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "S_thiopental",
+      "dG": -5.575,
+      "B": 5.575
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "R_thiopental",
+      "dG": -5.642,
+      "B": 5.642
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "propofol",
+      "dG": -5.609,
+      "B": 5.609
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "dtbp_26",
+      "dG": -4.519,
+      "B": 4.519
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "dtbp_24",
+      "dG": -5.543,
+      "B": 5.543
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_1",
+      "ligand": "picrotoxinin",
+      "dG": -3.198,
+      "B": 3.198
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "R_etomidate",
+      "dG": -5.215,
+      "B": 5.215
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "S_etomidate",
+      "dG": -5.202,
+      "B": 5.202
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "S_nidradine",
+      "dG": -5.375,
+      "B": 5.375
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "R_nidradine",
+      "dG": -4.851,
+      "B": 4.851
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "alphaxalone",
+      "dG": -3.052,
+      "B": 3.052
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "delta16_alphaxalone",
+      "dG": -2.85,
+      "B": 2.85
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "allopregnanolone",
+      "dG": -2.898,
+      "B": 2.898
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "epiallopregnanolone",
+      "dG": -0.347,
+      "B": 0.347
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "S_ketamine",
+      "dG": -4.757,
+      "B": 4.757
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "R_ketamine",
+      "dG": -5.194,
+      "B": 5.194
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "S_thiopental",
+      "dG": -4.909,
+      "B": 4.909
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "R_thiopental",
+      "dG": -5.224,
+      "B": 5.224
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "propofol",
+      "dG": -4.958,
+      "B": 4.958
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "dtbp_26",
+      "dG": -4.301,
+      "B": 4.301
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "dtbp_24",
+      "dG": -6.194,
+      "B": 6.194
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3v",
+      "site": "beta_alpha_2",
+      "ligand": "picrotoxinin",
+      "dG": -1.93,
+      "B": 1.93
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "R_etomidate",
+      "dG": -5.715,
+      "B": 5.715
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "S_etomidate",
+      "dG": -5.863,
+      "B": 5.863
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "S_nidradine",
+      "dG": -5.959,
+      "B": 5.959
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "R_nidradine",
+      "dG": -5.953,
+      "B": 5.953
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "alphaxalone",
+      "dG": -3.466,
+      "B": 3.466
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "delta16_alphaxalone",
+      "dG": -2.871,
+      "B": 2.871
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "allopregnanolone",
+      "dG": -3.911,
+      "B": 3.911
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "epiallopregnanolone",
+      "dG": -3.222,
+      "B": 3.222
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "S_ketamine",
+      "dG": -5.785,
+      "B": 5.785
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "R_ketamine",
+      "dG": -5.884,
+      "B": 5.884
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "S_thiopental",
+      "dG": -5.363,
+      "B": 5.363
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "R_thiopental",
+      "dG": -5.271,
+      "B": 5.271
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "propofol",
+      "dG": -5.801,
+      "B": 5.801
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "dtbp_26",
+      "dG": -6.211,
+      "B": 6.211
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "dtbp_24",
+      "dG": -6.543,
+      "B": 6.543
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_9ynn",
+      "site": "nidradine_1",
+      "ligand": "picrotoxinin",
+      "dG": -1.629,
+      "B": 1.629
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "R_etomidate",
+      "dG": -5.688,
+      "B": 5.688
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "S_etomidate",
+      "dG": -5.46,
+      "B": 5.46
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "S_nidradine",
+      "dG": -5.725,
+      "B": 5.725
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "R_nidradine",
+      "dG": -5.567,
+      "B": 5.567
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "alphaxalone",
+      "dG": -3.541,
+      "B": 3.541
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "delta16_alphaxalone",
+      "dG": -3.346,
+      "B": 3.346
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "allopregnanolone",
+      "dG": -3.375,
+      "B": 3.375
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "epiallopregnanolone",
+      "dG": -3.745,
+      "B": 3.745
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "S_ketamine",
+      "dG": -4.528,
+      "B": 4.528
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "R_ketamine",
+      "dG": -4.467,
+      "B": 4.467
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "S_thiopental",
+      "dG": -5.296,
+      "B": 5.296
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "R_thiopental",
+      "dG": -5.201,
+      "B": 5.201
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "propofol",
+      "dG": -6.355,
+      "B": 6.355
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "dtbp_26",
+      "dG": -5.389,
+      "B": 5.389
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "dtbp_24",
+      "dG": -5.678,
+      "B": 5.678
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_1",
+      "ligand": "picrotoxinin",
+      "dG": -2.832,
+      "B": 2.832
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "R_etomidate",
+      "dG": -5.772,
+      "B": 5.772
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "S_etomidate",
+      "dG": -5.438,
+      "B": 5.438
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "S_nidradine",
+      "dG": -5.414,
+      "B": 5.414
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "R_nidradine",
+      "dG": -5.54,
+      "B": 5.54
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "alphaxalone",
+      "dG": -4.639,
+      "B": 4.639
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "delta16_alphaxalone",
+      "dG": -4.538,
+      "B": 4.538
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "allopregnanolone",
+      "dG": -3.223,
+      "B": 3.223
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "epiallopregnanolone",
+      "dG": -3.77,
+      "B": 3.77
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "S_ketamine",
+      "dG": -5.73,
+      "B": 5.73
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "R_ketamine",
+      "dG": -5.835,
+      "B": 5.835
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "S_thiopental",
+      "dG": -5.16,
+      "B": 5.16
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "R_thiopental",
+      "dG": -5.253,
+      "B": 5.253
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "propofol",
+      "dG": -6.427,
+      "B": 6.427
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "dtbp_26",
+      "dG": -5.17,
+      "B": 5.17
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "dtbp_24",
+      "dG": -5.398,
+      "B": 5.398
+    },
+    {
+      "sf": "vinardo",
+      "target": "gabaa_6x3t",
+      "site": "propofol_2",
+      "ligand": "picrotoxinin",
+      "dG": -4.048,
+      "B": 4.048
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "R_etomidate",
+      "dG": -4.762,
+      "B": 4.762
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "S_etomidate",
+      "dG": -3.719,
+      "B": 3.719
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "S_nidradine",
+      "dG": -4.13,
+      "B": 4.13
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "R_nidradine",
+      "dG": -4.37,
+      "B": 4.37
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "alphaxalone",
+      "dG": -4.39,
+      "B": 4.39
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "delta16_alphaxalone",
+      "dG": -4.901,
+      "B": 4.901
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "allopregnanolone",
+      "dG": -3.929,
+      "B": 3.929
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "epiallopregnanolone",
+      "dG": -4.828,
+      "B": 4.828
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "S_ketamine",
+      "dG": -4.076,
+      "B": 4.076
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "R_ketamine",
+      "dG": -3.748,
+      "B": 3.748
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "S_thiopental",
+      "dG": -4.049,
+      "B": 4.049
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "R_thiopental",
+      "dG": -3.503,
+      "B": 3.503
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "propofol",
+      "dG": -3.969,
+      "B": 3.969
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "dtbp_26",
+      "dG": -3.816,
+      "B": 3.816
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "dtbp_24",
+      "dG": -3.604,
+      "B": 3.604
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_1",
+      "ligand": "picrotoxinin",
+      "dG": -3.209,
+      "B": 3.209
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "R_etomidate",
+      "dG": -3.77,
+      "B": 3.77
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "S_etomidate",
+      "dG": -4.222,
+      "B": 4.222
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "S_nidradine",
+      "dG": -5.088,
+      "B": 5.088
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "R_nidradine",
+      "dG": -2.779,
+      "B": 2.779
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "alphaxalone",
+      "dG": 7.746,
+      "B": -7.746
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "delta16_alphaxalone",
+      "dG": 0.353,
+      "B": -0.353
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "allopregnanolone",
+      "dG": -4.141,
+      "B": 4.141
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "epiallopregnanolone",
+      "dG": 3.917,
+      "B": -3.917
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "S_ketamine",
+      "dG": -4.312,
+      "B": 4.312
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "R_ketamine",
+      "dG": -4.672,
+      "B": 4.672
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "S_thiopental",
+      "dG": -3.115,
+      "B": 3.115
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "R_thiopental",
+      "dG": -3.009,
+      "B": 3.009
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "propofol",
+      "dG": -4.575,
+      "B": 4.575
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "dtbp_26",
+      "dG": -3.829,
+      "B": 3.829
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "dtbp_24",
+      "dG": -3.861,
+      "B": 3.861
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_4",
+      "ligand": "picrotoxinin",
+      "dG": 4.973,
+      "B": -4.973
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "R_etomidate",
+      "dG": -4.591,
+      "B": 4.591
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "S_etomidate",
+      "dG": -4.646,
+      "B": 4.646
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "S_nidradine",
+      "dG": -5.158,
+      "B": 5.158
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "R_nidradine",
+      "dG": -4.986,
+      "B": 4.986
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "alphaxalone",
+      "dG": -4.106,
+      "B": 4.106
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "delta16_alphaxalone",
+      "dG": -3.404,
+      "B": 3.404
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "allopregnanolone",
+      "dG": -4.235,
+      "B": 4.235
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "epiallopregnanolone",
+      "dG": -5.257,
+      "B": 5.257
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "S_ketamine",
+      "dG": -4.273,
+      "B": 4.273
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "R_ketamine",
+      "dG": -4.431,
+      "B": 4.431
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "S_thiopental",
+      "dG": -4.194,
+      "B": 4.194
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "R_thiopental",
+      "dG": -4.884,
+      "B": 4.884
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "propofol",
+      "dG": -4.522,
+      "B": 4.522
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "dtbp_26",
+      "dG": -4.415,
+      "B": 4.415
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "dtbp_24",
+      "dG": -5.095,
+      "B": 5.095
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_5",
+      "ligand": "picrotoxinin",
+      "dG": -3.637,
+      "B": 3.637
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "R_etomidate",
+      "dG": -1.864,
+      "B": 1.864
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "S_etomidate",
+      "dG": -2.25,
+      "B": 2.25
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "S_nidradine",
+      "dG": 6.732,
+      "B": -6.732
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "R_nidradine",
+      "dG": 5.913,
+      "B": -5.913
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "alphaxalone",
+      "dG": 15.741,
+      "B": -15.741
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "delta16_alphaxalone",
+      "dG": 10.755,
+      "B": -10.755
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "allopregnanolone",
+      "dG": 22.26,
+      "B": -22.26
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "epiallopregnanolone",
+      "dG": 9.45,
+      "B": -9.45
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "S_ketamine",
+      "dG": 1.01,
+      "B": -1.01
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "R_ketamine",
+      "dG": -2.246,
+      "B": 2.246
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "S_thiopental",
+      "dG": -1.481,
+      "B": 1.481
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "R_thiopental",
+      "dG": -1.813,
+      "B": 1.813
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "propofol",
+      "dG": -3.597,
+      "B": 3.597
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "dtbp_26",
+      "dG": -2.457,
+      "B": 2.457
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "dtbp_24",
+      "dG": -1.695,
+      "B": 1.695
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_7",
+      "ligand": "picrotoxinin",
+      "dG": 7.118,
+      "B": -7.118
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "R_etomidate",
+      "dG": 1.845,
+      "B": -1.845
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "S_etomidate",
+      "dG": 1.231,
+      "B": -1.231
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "S_nidradine",
+      "dG": 5.573,
+      "B": -5.573
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "R_nidradine",
+      "dG": 4.683,
+      "B": -4.683
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "alphaxalone",
+      "dG": 26.788,
+      "B": -26.788
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "delta16_alphaxalone",
+      "dG": 22.524,
+      "B": -22.524
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "allopregnanolone",
+      "dG": 16.511,
+      "B": -16.511
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "epiallopregnanolone",
+      "dG": 18.721,
+      "B": -18.721
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "S_ketamine",
+      "dG": -1.141,
+      "B": 1.141
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "R_ketamine",
+      "dG": 0.409,
+      "B": -0.409
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "S_thiopental",
+      "dG": -1.179,
+      "B": 1.179
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "R_thiopental",
+      "dG": -2.071,
+      "B": 2.071
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "propofol",
+      "dG": -0.669,
+      "B": 0.669
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "dtbp_26",
+      "dG": 6.58,
+      "B": -6.58
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "dtbp_24",
+      "dG": 6.27,
+      "B": -6.27
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_8",
+      "ligand": "picrotoxinin",
+      "dG": 0.558,
+      "B": -0.558
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "R_etomidate",
+      "dG": -3.701,
+      "B": 3.701
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "S_etomidate",
+      "dG": -3.655,
+      "B": 3.655
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "S_nidradine",
+      "dG": -4.323,
+      "B": 4.323
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "R_nidradine",
+      "dG": -4.121,
+      "B": 4.121
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "alphaxalone",
+      "dG": -4.077,
+      "B": 4.077
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "delta16_alphaxalone",
+      "dG": -3.645,
+      "B": 3.645
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "allopregnanolone",
+      "dG": -3.832,
+      "B": 3.832
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "epiallopregnanolone",
+      "dG": -3.905,
+      "B": 3.905
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "S_ketamine",
+      "dG": -4.308,
+      "B": 4.308
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "R_ketamine",
+      "dG": -3.165,
+      "B": 3.165
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "S_thiopental",
+      "dG": -3.74,
+      "B": 3.74
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "R_thiopental",
+      "dG": -3.418,
+      "B": 3.418
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "propofol",
+      "dG": -4.169,
+      "B": 4.169
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "dtbp_26",
+      "dG": -3.641,
+      "B": 3.641
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "dtbp_24",
+      "dG": -3.433,
+      "B": 3.433
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_13",
+      "ligand": "picrotoxinin",
+      "dG": -2.674,
+      "B": 2.674
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "R_etomidate",
+      "dG": -3.338,
+      "B": 3.338
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "S_etomidate",
+      "dG": -2.986,
+      "B": 2.986
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "S_nidradine",
+      "dG": -3.855,
+      "B": 3.855
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "R_nidradine",
+      "dG": -3.699,
+      "B": 3.699
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "alphaxalone",
+      "dG": -4.156,
+      "B": 4.156
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "delta16_alphaxalone",
+      "dG": -3.765,
+      "B": 3.765
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "allopregnanolone",
+      "dG": -3.857,
+      "B": 3.857
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "epiallopregnanolone",
+      "dG": -4.229,
+      "B": 4.229
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "S_ketamine",
+      "dG": -3.103,
+      "B": 3.103
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "R_ketamine",
+      "dG": -3.161,
+      "B": 3.161
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "S_thiopental",
+      "dG": -3.065,
+      "B": 3.065
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "R_thiopental",
+      "dG": -2.989,
+      "B": 2.989
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "propofol",
+      "dG": -3.881,
+      "B": 3.881
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "dtbp_26",
+      "dG": -3.772,
+      "B": 3.772
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "dtbp_24",
+      "dG": -3.609,
+      "B": 3.609
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_17",
+      "ligand": "picrotoxinin",
+      "dG": -3.043,
+      "B": 3.043
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "R_etomidate",
+      "dG": 30.631,
+      "B": -30.631
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "S_etomidate",
+      "dG": 27.616,
+      "B": -27.616
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "S_nidradine",
+      "dG": 56.594,
+      "B": -56.594
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "R_nidradine",
+      "dG": 62.791,
+      "B": -62.791
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "alphaxalone",
+      "dG": 83.851,
+      "B": -83.851
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "delta16_alphaxalone",
+      "dG": 87.359,
+      "B": -87.359
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "allopregnanolone",
+      "dG": 88.093,
+      "B": -88.093
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "epiallopregnanolone",
+      "dG": 80.747,
+      "B": -80.747
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "S_ketamine",
+      "dG": 34.053,
+      "B": -34.053
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "R_ketamine",
+      "dG": 31.302,
+      "B": -31.302
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "S_thiopental",
+      "dG": 25.093,
+      "B": -25.093
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "R_thiopental",
+      "dG": 29.258,
+      "B": -29.258
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "propofol",
+      "dG": 20.444,
+      "B": -20.444
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "dtbp_26",
+      "dG": 31.285,
+      "B": -31.285
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "dtbp_24",
+      "dG": 31.269,
+      "B": -31.269
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_1jff",
+      "site": "site_38",
+      "ligand": "picrotoxinin",
+      "dG": 61.053,
+      "B": -61.053
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "R_etomidate",
+      "dG": -0.083,
+      "B": 0.083
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "S_etomidate",
+      "dG": -0.394,
+      "B": 0.394
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "S_nidradine",
+      "dG": -0.43,
+      "B": 0.43
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "R_nidradine",
+      "dG": -0.171,
+      "B": 0.171
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "alphaxalone",
+      "dG": -0.223,
+      "B": 0.223
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "delta16_alphaxalone",
+      "dG": -0.392,
+      "B": 0.392
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "allopregnanolone",
+      "dG": -0.384,
+      "B": 0.384
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "epiallopregnanolone",
+      "dG": -0.422,
+      "B": 0.422
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "S_ketamine",
+      "dG": -0.124,
+      "B": 0.124
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "R_ketamine",
+      "dG": -0.133,
+      "B": 0.133
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "S_thiopental",
+      "dG": -0.101,
+      "B": 0.101
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "R_thiopental",
+      "dG": -0.167,
+      "B": 0.167
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "propofol",
+      "dG": -0.156,
+      "B": 0.156
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "dtbp_26",
+      "dG": -0.161,
+      "B": 0.161
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "dtbp_24",
+      "dG": -0.153,
+      "B": 0.153
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "colchicine_interface",
+      "ligand": "picrotoxinin",
+      "dG": -0.376,
+      "B": 0.376
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "R_etomidate",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "S_etomidate",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "S_nidradine",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "R_nidradine",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "alphaxalone",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "delta16_alphaxalone",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "allopregnanolone",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "epiallopregnanolone",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "S_ketamine",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "R_ketamine",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "S_thiopental",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "R_thiopental",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "propofol",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "dtbp_26",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "dtbp_24",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "tubulin_4i4t",
+      "site": "beta_taxane_pocket",
+      "ligand": "picrotoxinin",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "R_etomidate",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "S_etomidate",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "S_nidradine",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "R_nidradine",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "alphaxalone",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "delta16_alphaxalone",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "allopregnanolone",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "epiallopregnanolone",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "S_ketamine",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "R_ketamine",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "S_thiopental",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "R_thiopental",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "propofol",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "dtbp_26",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "dtbp_24",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "albumin_1e7b",
+      "site": "halothane_1",
+      "ligand": "picrotoxinin",
+      "dG": 0.0,
+      "B": -0.0
+    },
+    {
+      "sf": "vinardo",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "R_etomidate",
+      "dG": -4.787,
+      "B": 4.787
+    },
+    {
+      "sf": "vinardo",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "S_etomidate",
+      "dG": -4.1,
+      "B": 4.1
+    },
+    {
+      "sf": "vinardo",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "S_nidradine",
+      "dG": -5.226,
+      "B": 5.226
+    },
+    {
+      "sf": "vinardo",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "R_nidradine",
+      "dG": -5.021,
+      "B": 5.021
+    },
+    {
+      "sf": "vinardo",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "alphaxalone",
+      "dG": -4.999,
+      "B": 4.999
+    },
+    {
+      "sf": "vinardo",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "delta16_alphaxalone",
+      "dG": -4.761,
+      "B": 4.761
+    },
+    {
+      "sf": "vinardo",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "allopregnanolone",
+      "dG": -4.997,
+      "B": 4.997
+    },
+    {
+      "sf": "vinardo",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "epiallopregnanolone",
+      "dG": -5.496,
+      "B": 5.496
+    },
+    {
+      "sf": "vinardo",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "S_ketamine",
+      "dG": -4.143,
+      "B": 4.143
+    },
+    {
+      "sf": "vinardo",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "R_ketamine",
+      "dG": -4.186,
+      "B": 4.186
+    },
+    {
+      "sf": "vinardo",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "S_thiopental",
+      "dG": -3.95,
+      "B": 3.95
+    },
+    {
+      "sf": "vinardo",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "R_thiopental",
+      "dG": -3.778,
+      "B": 3.778
+    },
+    {
+      "sf": "vinardo",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "propofol",
+      "dG": -4.466,
+      "B": 4.466
+    },
+    {
+      "sf": "vinardo",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "dtbp_26",
+      "dG": -4.399,
+      "B": 4.399
+    },
+    {
+      "sf": "vinardo",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "dtbp_24",
+      "dG": -4.317,
+      "B": 4.317
+    },
+    {
+      "sf": "vinardo",
+      "target": "lysozyme_1dpx",
+      "site": "active_cleft",
+      "ligand": "picrotoxinin",
+      "dG": -3.191,
+      "B": 3.191
+    }
+  ],
+  "runtime_sec": 0.2
+}
