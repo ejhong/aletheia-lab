@@ -24,9 +24,15 @@ We audited both papers from first principles under a locked protocol.
 
 {{figure: xenon-spin-anesthesia/verdict}}
 
+## Reported vs. propagated pure-xenon error bars (Li 2018) {menu: Error bars}
+
+Dividing mixed-gas `ED50` by the `0.22` xenon fraction without scaling standard deviations made the extrapolated pure-xenon distributions look `4.55×` tighter than the measurements justify.
+
+{{figure: xenon-spin-anesthesia/errorbars}}
+
 ## Radical-pair coherence barrier across reaction and relaxation rates {menu: Spin-dynamics map}
 
-Combined error against Li et al.'s (2018) potency ratios across reaction rate `k` and spin-relaxation rate `r` (`a₁' = 1896 µT`, `Trp-N`). The green matching band sits entirely below `r ≈ 8 × 10⁷ s⁻¹` (`T₂ ≥ 12.6 ns`), separated by more than an order of magnitude from free superoxide's physical relaxation wall (`r ≥ 10⁹ s⁻¹`, `T₂ ≤ 1 ns`).
+Combined error against Li et al.'s (2018) potency ratios across reaction rate `k` and spin-relaxation rate `r` (`a₁' = 1896 µT`, `Trp-N`). The teal matching band sits entirely below `r ≈ 8 × 10⁷ s⁻¹` (`T₂ ≥ 12.6 ns`), separated by more than an order of magnitude from free superoxide's physical relaxation wall (dashed copper line, `r ≥ 10⁹ s⁻¹`, `T₂ ≤ 1 ns`).
 
 {{figure: xenon-spin-anesthesia/heatmap}}
 

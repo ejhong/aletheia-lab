@@ -1,22 +1,23 @@
-<div class="chart-box" id="sr-scaling-box" style="margin:1.5rem 0;padding:1rem;border:1px solid #e5e7eb;border-radius:8px;background:#fff;">
-  <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;justify-content:space-between;margin-bottom:0.75rem;">
-    <strong style="font-size:0.95rem;">Ordered (W = 0) superradiance scaling vs. tryptophan count N</strong>
-    <div>
-      <button type="button" data-mode="S" class="sr-btn" style="padding:0.25rem 0.6rem;border:1px solid #1d4ed8;background:#1d4ed8;color:#fff;border-radius:4px;cursor:pointer;font-size:0.82rem;">Superradiance S_max</button>
-      <button type="button" data-mode="QY" class="sr-btn" style="padding:0.25rem 0.6rem;border:1px solid #d1d5db;background:#fff;color:#111;border-radius:4px;cursor:pointer;font-size:0.82rem;">Thermal QY (%)</button>
-    </div>
+<figure class="fig" id="sr-scaling-box" aria-label="Ordered superradiance and quantum yield scaling with tryptophan count">
+<div style="display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;justify-content:space-between;margin:0 0 .7rem;">
+  <p class="fig-legend" style="margin:0;"><span class="key"><svg viewBox="0 0 18 10" width="18" height="10" aria-hidden="true"><line x1="0" x2="18" y1="5" y2="5" stroke="var(--copper)" stroke-width="2.6"/></svg> Microtubule (1JFF, published build)</span><span class="key"><svg viewBox="0 0 18 10" width="18" height="10" aria-hidden="true"><line x1="0" x2="18" y1="5" y2="5" stroke="color-mix(in oklab, var(--copper) 65%, var(--ink))" stroke-width="2.6"/></svg> Microtubule (6DPU, cryo-EM)</span><span class="key"><svg viewBox="0 0 18 10" width="18" height="10" aria-hidden="true"><line x1="0" x2="18" y1="5" y2="5" stroke="var(--verdigris)" stroke-width="2"/></svg> Tobacco Mosaic Virus capsid (4UDV)</span><span class="key"><svg viewBox="0 0 18 10" width="18" height="10" aria-hidden="true"><line x1="0" x2="18" y1="5" y2="5" stroke="var(--ochre)" stroke-width="2"/></svg> F-actin filament (6BNO)</span><span class="key"><svg viewBox="0 0 18 10" width="18" height="10" aria-hidden="true"><line x1="0" x2="18" y1="5" y2="5" stroke="var(--slate)" stroke-width="2"/></svg> Bacterial PulG pilus (5WDA)</span><span class="key"><svg viewBox="0 0 18 10" width="18" height="10" aria-hidden="true"><line x1="0" x2="18" y1="5" y2="5" stroke="var(--faint)" stroke-width="2" stroke-dasharray="4 3"/></svg> MT positions, random dipole angles</span><span class="key"><svg viewBox="0 0 18 10" width="18" height="10" aria-hidden="true"><line x1="0" x2="18" y1="5" y2="5" stroke="color-mix(in oklab, var(--faint) 65%, transparent)" stroke-width="2" stroke-dasharray="4 3"/></svg> Random positions &amp; angles on MT</span></p>
+  <div role="group" aria-label="Metric toggle" style="display:inline-flex;border:1px solid var(--line);border-radius:2px;overflow:hidden;">
+    <button type="button" data-mode="S" class="sr-btn" aria-pressed="true" style="padding:.3rem .7rem;border:0;background:var(--ink);color:var(--paper);font:500 11px/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;">S_max (×)</button>
+    <button type="button" data-mode="QY" class="sr-btn" aria-pressed="false" style="padding:.3rem .7rem;border:0;border-left:1px solid var(--line);background:var(--paper);color:var(--ink-soft);font:500 11px/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;">Thermal QY (%)</button>
   </div>
-  <svg id="sr-scaling-svg" viewBox="0 0 720 340" style="width:100%;height:auto;display:block;"></svg>
-  <div id="sr-scaling-legend" style="display:flex;flex-wrap:wrap;gap:0.6rem 1.1rem;margin-top:0.6rem;font-size:0.8rem;color:#374151;"></div>
 </div>
+<div class="fig-scroll">
+  <svg id="sr-scaling-svg" class="chart" viewBox="0 0 720 330" role="img" xmlns="http://www.w3.org/2000/svg"></svg>
+</div>
+<figcaption>Ordered (W = 0) radiative scaling across network size N up to 1,248 tryptophans. Tobacco Mosaic Virus capsid (teal) matches or exceeds the published 1JFF microtubule build (copper) at every length, while F-actin (ochre) rises steeply to ~20.1% thermal quantum yield compared with 14.2% for 1JFF and 13.6% for cryo-EM 6DPU. Switch metrics above or hover any point for exact numbers.</figcaption>
+</figure>
 <script>
 (function(){
-  const D = {"order": ["MT_1JFF", "MT_6DPU", "TMV_4UDV", "F_actin_6BNO", "PulG_5WDA", "MT_rand_orient", "MT_rand_cyl"], "labels": {"MT_1JFF": "Microtubule (1JFF, Celardo/Babcock build)", "MT_6DPU": "Microtubule (6DPU, cryo-EM GMPCPP)", "F_actin_6BNO": "F-actin filament (6BNO, cytoskeleton)", "TMV_4UDV": "Tobacco Mosaic Virus capsid (4UDV)", "PulG_5WDA": "Bacterial PulG pseudopilus (5WDA)", "MT_rand_orient": "MT positions, random dipole angles", "MT_rand_cyl": "Random positions & angles on MT cylinder", "HIV1_3J34": "HIV-1 capsid patch (3J34, 210 Trp)", "ComplexI_6G72": "Mitochondrial Complex I (6G72, 168 Trp)", "RuBisCO_8RUC": "Spinach RuBisCO (8RUC, 96 Trp)", "GABAA_6X3V": "GABA-A receptor (6X3V, 45 Trp)", "Proteasome_4R3O": "20S Proteasome barrel (4R3O, 36 Trp)", "TuD_1JFF": "Single tubulin dimer (1JFF, 8 Trp)"}, "colors": {"MT_1JFF": "#1d4ed8", "MT_6DPU": "#0284c7", "TMV_4UDV": "#b91c1c", "F_actin_6BNO": "#d97706", "PulG_5WDA": "#059669", "MT_rand_orient": "#6b7280", "MT_rand_cyl": "#9ca3af"}, "series": {"MT_1JFF": [{"N": 104, "S": 11.9, "QY": 13.61, "dQY": 9.73}, {"N": 208, "S": 14.13, "QY": 13.94, "dQY": 12.4}, {"N": 416, "S": 28.75, "QY": 14.13, "dQY": 13.95}, {"N": 624, "S": 84.94, "QY": 14.2, "dQY": 14.52}, {"N": 832, "S": 132.73, "QY": 14.24, "dQY": 14.82}, {"N": 1040, "S": 171.8, "QY": 14.26, "dQY": 15.01}, {"N": 1248, "S": 204.48, "QY": 14.28, "dQY": 15.13}], "MT_6DPU": [{"N": 104, "S": 7.55, "QY": 12.93, "dQY": 4.28}, {"N": 208, "S": 14.99, "QY": 13.28, "dQY": 7.1}, {"N": 416, "S": 29.64, "QY": 13.46, "dQY": 8.53}, {"N": 624, "S": 34.26, "QY": 13.52, "dQY": 9.02}, {"N": 832, "S": 56.25, "QY": 13.55, "dQY": 9.27}, {"N": 1040, "S": 68.82, "QY": 13.57, "dQY": 9.42}, {"N": 1248, "S": 81.66, "QY": 13.58, "dQY": 9.51}], "TMV_4UDV": [{"N": 147, "S": 26.12, "QY": 11.99, "dQY": -3.33}, {"N": 294, "S": 53.14, "QY": 11.58, "dQY": -6.62}, {"N": 441, "S": 69.78, "QY": 11.4, "dQY": -8.06}, {"N": 588, "S": 98.63, "QY": 11.3, "dQY": -8.88}, {"N": 882, "S": 139.17, "QY": 11.19, "dQY": -9.78}, {"N": 1176, "S": 176.5, "QY": 11.13, "dQY": -10.27}], "F_actin_6BNO": [{"N": 104, "S": 26.65, "QY": 20.23, "dQY": 63.13}, {"N": 208, "S": 40.06, "QY": 20.21, "dQY": 62.96}, {"N": 416, "S": 44.51, "QY": 20.2, "dQY": 62.88}, {"N": 624, "S": 49.05, "QY": 20.19, "dQY": 62.85}, {"N": 832, "S": 53.28, "QY": 20.19, "dQY": 62.84}, {"N": 1040, "S": 56.68, "QY": 20.19, "dQY": 62.83}, {"N": 1248, "S": 59.07, "QY": 20.19, "dQY": 62.83}], "PulG_5WDA": [{"N": 104, "S": 72.08, "QY": 12.67, "dQY": 2.15}, {"N": 208, "S": 121.44, "QY": 12.69, "dQY": 2.37}, {"N": 416, "S": 157.49, "QY": 12.71, "dQY": 2.49}, {"N": 624, "S": 166.19, "QY": 12.71, "dQY": 2.52}, {"N": 832, "S": 169.44, "QY": 12.72, "dQY": 2.54}, {"N": 1040, "S": 170.99, "QY": 12.72, "dQY": 2.55}], "MT_rand_orient": [{"N": 104, "S": 4.39, "QY": 12.46, "dQY": 0.46}, {"N": 208, "S": 4.71, "QY": 12.39, "dQY": -0.11}, {"N": 416, "S": 5.37, "QY": 12.52, "dQY": 0.93}, {"N": 624, "S": 6.58, "QY": 12.46, "dQY": 0.51}, {"N": 832, "S": 6.49, "QY": 12.45, "dQY": 0.4}, {"N": 1040, "S": 7.34, "QY": 12.5, "dQY": 0.84}], "MT_rand_cyl": [{"N": 104, "S": 3.41, "QY": 13.75, "dQY": 10.88}, {"N": 208, "S": 4.26, "QY": 12.62, "dQY": 1.78}, {"N": 416, "S": 4.69, "QY": 10.73, "dQY": -13.5}, {"N": 624, "S": 5.06, "QY": 14.7, "dQY": 18.54}, {"N": 832, "S": 5.13, "QY": 9.73, "dQY": -21.53}, {"N": 1040, "S": 5.47, "QY": 10.9, "dQY": -12.06}]}};
+  const D = {"order": ["MT_1JFF", "MT_6DPU", "TMV_4UDV", "F_actin_6BNO", "PulG_5WDA", "MT_rand_orient", "MT_rand_cyl"], "labels": {"MT_1JFF": "Microtubule (1JFF, published build)", "MT_6DPU": "Microtubule (6DPU, cryo-EM)", "TMV_4UDV": "Tobacco Mosaic Virus capsid (4UDV)", "F_actin_6BNO": "F-actin filament (6BNO)", "PulG_5WDA": "Bacterial PulG pilus (5WDA)", "MT_rand_orient": "MT positions, random dipole angles", "MT_rand_cyl": "Random positions & angles on MT", "HIV1_3J34": "HIV-1 capsid patch (3J34, 210 Trp)", "ComplexI_6G72": "Mitochondrial Complex I (6G72, 168 Trp)", "RuBisCO_8RUC": "Spinach RuBisCO (8RUC, 96 Trp)", "GABAA_6X3V": "GABA-A receptor (6X3V, 45 Trp)", "Proteasome_4R3O": "20S Proteasome barrel (4R3O, 36 Trp)", "TuD_1JFF": "Single tubulin dimer (1JFF, 8 Trp)"}, "colors": {"MT_1JFF": "var(--copper)", "MT_6DPU": "color-mix(in oklab, var(--copper) 65%, var(--ink))", "TMV_4UDV": "var(--verdigris)", "F_actin_6BNO": "var(--ochre)", "PulG_5WDA": "var(--slate)", "MT_rand_orient": "var(--faint)", "MT_rand_cyl": "color-mix(in oklab, var(--faint) 65%, transparent)"}, "series": {"MT_1JFF": [{"N": 104, "S": 11.9, "QY": 13.61, "dQY": 9.73}, {"N": 208, "S": 14.13, "QY": 13.94, "dQY": 12.4}, {"N": 416, "S": 28.75, "QY": 14.13, "dQY": 13.95}, {"N": 624, "S": 84.94, "QY": 14.2, "dQY": 14.52}, {"N": 832, "S": 132.73, "QY": 14.24, "dQY": 14.82}, {"N": 1040, "S": 171.8, "QY": 14.26, "dQY": 15.01}, {"N": 1248, "S": 204.48, "QY": 14.28, "dQY": 15.13}], "MT_6DPU": [{"N": 104, "S": 7.55, "QY": 12.93, "dQY": 4.28}, {"N": 208, "S": 14.99, "QY": 13.28, "dQY": 7.1}, {"N": 416, "S": 29.64, "QY": 13.46, "dQY": 8.53}, {"N": 624, "S": 34.26, "QY": 13.52, "dQY": 9.02}, {"N": 832, "S": 56.25, "QY": 13.55, "dQY": 9.27}, {"N": 1040, "S": 68.82, "QY": 13.57, "dQY": 9.42}, {"N": 1248, "S": 81.66, "QY": 13.58, "dQY": 9.51}], "TMV_4UDV": [{"N": 147, "S": 26.12, "QY": 11.99, "dQY": -3.33}, {"N": 294, "S": 53.14, "QY": 11.58, "dQY": -6.62}, {"N": 441, "S": 69.78, "QY": 11.4, "dQY": -8.06}, {"N": 588, "S": 98.63, "QY": 11.3, "dQY": -8.88}, {"N": 882, "S": 139.17, "QY": 11.19, "dQY": -9.78}, {"N": 1176, "S": 176.5, "QY": 11.13, "dQY": -10.27}], "F_actin_6BNO": [{"N": 104, "S": 26.65, "QY": 20.23, "dQY": 63.13}, {"N": 208, "S": 40.06, "QY": 20.21, "dQY": 62.96}, {"N": 416, "S": 44.51, "QY": 20.2, "dQY": 62.88}, {"N": 624, "S": 49.05, "QY": 20.19, "dQY": 62.85}, {"N": 832, "S": 53.28, "QY": 20.19, "dQY": 62.84}, {"N": 1040, "S": 56.68, "QY": 20.19, "dQY": 62.83}, {"N": 1248, "S": 59.07, "QY": 20.19, "dQY": 62.83}], "PulG_5WDA": [{"N": 104, "S": 72.08, "QY": 12.67, "dQY": 2.15}, {"N": 208, "S": 121.44, "QY": 12.69, "dQY": 2.37}, {"N": 416, "S": 157.49, "QY": 12.71, "dQY": 2.49}, {"N": 624, "S": 166.19, "QY": 12.71, "dQY": 2.52}, {"N": 832, "S": 169.44, "QY": 12.72, "dQY": 2.54}, {"N": 1040, "S": 170.99, "QY": 12.72, "dQY": 2.55}], "MT_rand_orient": [{"N": 104, "S": 4.39, "QY": 12.46, "dQY": 0.46}, {"N": 208, "S": 4.71, "QY": 12.39, "dQY": -0.11}, {"N": 416, "S": 5.37, "QY": 12.52, "dQY": 0.93}, {"N": 624, "S": 6.58, "QY": 12.46, "dQY": 0.51}, {"N": 832, "S": 6.49, "QY": 12.45, "dQY": 0.4}, {"N": 1040, "S": 7.34, "QY": 12.5, "dQY": 0.84}], "MT_rand_cyl": [{"N": 104, "S": 3.41, "QY": 13.75, "dQY": 10.88}, {"N": 208, "S": 4.26, "QY": 12.62, "dQY": 1.78}, {"N": 416, "S": 4.69, "QY": 10.73, "dQY": -13.5}, {"N": 624, "S": 5.06, "QY": 14.7, "dQY": 18.54}, {"N": 832, "S": 5.13, "QY": 9.73, "dQY": -21.53}, {"N": 1040, "S": 5.47, "QY": 10.9, "dQY": -12.06}]}};
   const svg = document.getElementById("sr-scaling-svg");
-  const leg = document.getElementById("sr-scaling-legend");
   const btns = document.querySelectorAll("#sr-scaling-box .sr-btn");
   function render(mode){
-    const W=720, H=340, ml=58, mr=20, mt=18, mb=42;
+    const W=720, H=330, ml=60, mr=22, mt=16, mb=42;
     const pw=W-ml-mr, ph=H-mt-mb;
     let maxN=0, minY=(mode==="S"?0:10), maxY=(mode==="S"?10:15);
     D.order.forEach(k => D.series[k].forEach(p => {
@@ -25,47 +26,64 @@
       if(v>maxY) maxY=v;
       if(v<minY) minY=v;
     }));
-    maxY = mode==="S" ? Math.ceil(maxY*1.12) : Math.ceil(maxY+1.5);
-    minY = mode==="S" ? 0 : Math.floor(Math.min(minY, 11.5));
+    maxY = mode==="S" ? Math.ceil(maxY*1.1/20)*20 : Math.ceil(maxY+1.2);
+    minY = mode==="S" ? 0 : Math.floor(Math.min(minY, 10.5));
     const sx = n => ml + (n/maxN)*pw;
     const sy = v => mt + ph - ((v-minY)/(maxY-minY))*ph;
     let out = "";
     for(let i=0;i<=4;i++){
       const yv = minY + (maxY-minY)*i/4;
       const y = sy(yv);
-      out += `<line x1="${ml}" y1="${y}" x2="${W-mr}" y2="${y}" stroke="#e5e7eb" stroke-width="1"/>`;
-      out += `<text x="${ml-8}" y="${y+4}" text-anchor="end" font-size="11" fill="#6b7280">${mode==="S"?yv.toFixed(0)+"×":yv.toFixed(1)+"%"}</text>`;
+      out += `<line class="c-grid" x1="${ml}" y1="${y.toFixed(1)}" x2="${W-mr}" y2="${y.toFixed(1)}"/>`;
+      out += `<text class="c-tick" x="${ml-8}" y="${(y+4).toFixed(1)}" text-anchor="end">${mode==="S"?yv.toFixed(0)+"×":yv.toFixed(1)+"%"}</text>`;
     }
     if(mode==="QY"){
       const y0 = sy(12.4);
-      out += `<line x1="${ml}" y1="${y0}" x2="${W-mr}" y2="${y0}" stroke="#6b7280" stroke-dasharray="4,4" stroke-width="1.2"/>`;
-      out += `<text x="${W-mr-4}" y="${y0-5}" text-anchor="end" font-size="10.5" fill="#4b5563">Isolated Trp QY (12.4%)</text>`;
+      out += `<line class="c-zero" x1="${ml}" y1="${y0.toFixed(1)}" x2="${W-mr}" y2="${y0.toFixed(1)}" stroke-dasharray="4 4"/>`;
+      out += `<text class="c-sub" x="${W-mr-4}" y="${(y0-6).toFixed(1)}" text-anchor="end">Isolated Trp baseline (12.4%)</text>`;
     }
     for(const n of [0, 300, 600, 900, 1200]){
-      if(n>maxN+50) continue;
+      if(n>maxN+60) continue;
       const x = sx(n);
-      out += `<line x1="${x}" y1="${mt}" x2="${x}" y2="${mt+ph}" stroke="#f3f4f6" stroke-width="1"/>`;
-      out += `<text x="${x}" y="${H-mb+16}" text-anchor="middle" font-size="11" fill="#6b7280">${n}</text>`;
+      out += `<text class="c-tick" x="${x.toFixed(1)}" y="${H-mb+17}" text-anchor="middle">${n}</text>`;
     }
-    out += `<text x="${ml+pw/2}" y="${H-8}" text-anchor="middle" font-size="12" fill="#374151">Number of tryptophan residues (N)</text>`;
+    out += `<text class="c-axis" x="${ml+pw/2}" y="${H-6}" text-anchor="middle">Number of tryptophan residues (N)</text>`;
     D.order.forEach(k => {
       const pts = D.series[k];
       const col = D.colors[k];
-      const dash = k.startsWith("MT_rand") ? ' stroke-dasharray="5,4"' : "";
-      const sw = k.startsWith("MT_") && !k.startsWith("MT_rand") ? 2.6 : 2.0;
+      const dash = k.startsWith("MT_rand") ? ' stroke-dasharray="4 4"' : "";
+      const sw = k.startsWith("MT_") && !k.startsWith("MT_rand") ? 2.6 : 2.1;
       const d = pts.map((p,i)=>(i===0?"M":"L")+sx(p.N).toFixed(1)+","+sy(mode==="S"?p.S:p.QY).toFixed(1)).join(" ");
       out += `<path d="${d}" fill="none" stroke="${col}" stroke-width="${sw}"${dash}/>`;
       pts.forEach(p => {
         const cx=sx(p.N).toFixed(1), cy=sy(mode==="S"?p.S:p.QY).toFixed(1);
-        out += `<circle cx="${cx}" cy="${cy}" r="3.2" fill="${col}"><title>${D.labels[k]}: N=${p.N}, S_max=${p.S}×, QY=${p.QY}% (${p.dQY>=0?"+":""}${p.dQY}%)</title></circle>`;
+        const tip = `${D.labels[k]}|N = ${p.N} Trp · S_max = ${p.S}×|Thermal QY = ${p.QY}% (${p.dQY>=0?"+":""}${p.dQY}%)`;
+        out += `<g class="c-mark" tabindex="0" data-tip="${tip.replace(/"/g,"&quot;")}"><circle cx="${cx}" cy="${cy}" r="9" class="c-hit"/><circle cx="${cx}" cy="${cy}" r="3.6" fill="${col}" stroke="var(--paper)" stroke-width="1.5"/></g>`;
       });
     });
     svg.innerHTML = out;
-    leg.innerHTML = D.order.map(k => `<span style="display:inline-flex;align-items:center;gap:5px;"><span style="width:12px;height:3px;background:${D.colors[k]};display:inline-block;"></span>${D.labels[k]}</span>`).join("");
+    // Re-bind site.js tooltip handler for dynamically rendered marks
+    const tipEl = document.querySelector(".chart-tip");
+    if(tipEl){
+      svg.querySelectorAll("[data-tip]").forEach(el => {
+        el.addEventListener("pointerenter", e => {
+          tipEl.textContent="";
+          el.getAttribute("data-tip").split("|").forEach((ln,i)=>{ const nd=document.createElement(i===0?"b":"div"); nd.textContent=ln; tipEl.appendChild(nd); });
+          tipEl.hidden=false;
+          tipEl.style.left=Math.min(Math.max(8,e.clientX+14),window.innerWidth-tipEl.offsetWidth-8)+"px";
+          tipEl.style.top=Math.max(8,e.clientY+18)+"px";
+        });
+        el.addEventListener("pointermove", e => {
+          tipEl.style.left=Math.min(Math.max(8,e.clientX+14),window.innerWidth-tipEl.offsetWidth-8)+"px";
+          tipEl.style.top=Math.max(8,e.clientY+18)+"px";
+        });
+        el.addEventListener("pointerleave", ()=>{ tipEl.hidden=true; });
+      });
+    }
   }
   btns.forEach(b => b.addEventListener("click", () => {
-    btns.forEach(x => { x.style.background="#fff"; x.style.color="#111"; x.style.borderColor="#d1d5db"; });
-    b.style.background="#1d4ed8"; b.style.color="#fff"; b.style.borderColor="#1d4ed8";
+    btns.forEach(x => { x.style.background="var(--paper)"; x.style.color="var(--ink-soft)"; x.setAttribute("aria-pressed","false"); });
+    b.style.background="var(--ink)"; b.style.color="var(--paper)"; b.setAttribute("aria-pressed","true");
     render(b.dataset.mode);
   }));
   render("S");

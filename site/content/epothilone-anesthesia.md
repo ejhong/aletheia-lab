@@ -31,6 +31,12 @@ Positive Hedges' `g` means anaesthetic resistance (the Orch OR prediction); nega
 
 {{figure: epothilone-anesthesia/forest}}
 
+## Tolerance-subtraction audit of Khan et al. (2024) {menu: Tolerance audit}
+
+How much of the headline `+69 second` rat shift remains once the paper's own Table 3 repeated-isoflurane tolerance slopes are subtracted?
+
+{{figure: epothilone-anesthesia/tolerance}}
+
 ## What this means {menu: What it means}
 
 The published animal literature does not yet show that stabilizing brain microtubules blocks general anaesthesia. The two positive studies use induction-latency protocols from one lab — where the flagship rat experiment lacked a concurrent vehicle control and its own drug-free tolerance group drifted by the same `69 seconds` — while the only independent randomized steady-state `EC50` trial found brain-penetrant epothilone D made mice *more* sensitive to isoflurane, matching a microtubule destabilizer. Any future epothilone trial aimed at settling this question needs concurrent vehicle controls, a non-brain-penetrant stabilizer comparator, physiological blood-gas monitoring, and both hypnosis and immobility endpoints.

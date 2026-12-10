@@ -23,9 +23,9 @@ We designed a two-stage test across **16 compounds** (6 matched chiral/isomeric 
 
 {{figure: chiral-anesthetics-tubulin/verdict}}
 
-## Enantiomer & isomer score gaps across targets {menu: Comparison table}
+## Enantiomer & isomer score gaps across targets {menu: Comparison}
 
-Active-minus-inactive AutoDock Vina score differences (`ΔB`, `kcal/mol`; green `≥ +0.40`, red `≤ −0.40`). Neither `GABA_A` nor tubulin shows consistent positive stereoselectivity across the six pairs.
+Active-minus-inactive binding score gaps (`ΔB`, `kcal/mol`) across all five deep-cavity targets under both AutoDock Vina and Vinardo. Neither `GABA_A` nor tubulin shows consistent stereoselectivity across the six pairs, and both fall short of the `+0.50 kcal/mol` chirality gate.
 
 {{figure: chiral-anesthetics-tubulin/matrix}}
 
