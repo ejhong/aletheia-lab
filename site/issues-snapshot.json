@@ -1,6 +1,6 @@
 {
   "note": "Fallback copy of issue titles and text, used only when GitHub cannot be reached at build time. Refresh with: python3 scripts/build_site.py --snapshot. Labels (status) are never stored here.",
-  "retrieved": "2026-11-25",
+  "retrieved": "2026-12-10",
   "issues": {
     "1": {
       "title": "Penrose versus the machine",
@@ -253,6 +253,30 @@
     "143": {
       "title": "Sub-meter sonar hunt for submerged prehistoric stone structures: Lake Huron Alpena–Amberley Ridge and Western Baltic",
       "body": "Follow-up to #84 (drowned-walls) at sub-meter to 1 m resolution in the two basins where genuine ~9,000–11,000-year-old submerged Stone Age stone structures are already proven to exist:\n\n1. **Lake Huron — Alpena–Amberley Ridge & Thunder Bay shelf** (0.50 m – 2.0 m NOAA NCEI BAG multibeam & bathymetric LiDAR), where 9,000-year-old caribou drive-lanes and hunting blinds are documented in freshwater preservation.\n2. **German Western Baltic — Mecklenburg Bay, Kiel Bay, Fehmarn Belt, Arkona Basin** (1.0 m BSH multibeam grids via open CC-BY 4.0 Zenodo 10.5281/zenodo.19131526 and/or BSH open data, masked against PANGAEA 10.1594/PANGAEA.988426 munition piles and trawl scars), the exact neighborhood of the 11,000-year-old Blinkerwall.\n\nFolder: `questions/drowned-walls-submeter/`\nBranch: `q/drowned-walls-submeter`"
+    },
+    "145": {
+      "title": "Is the Indus script cracked?",
+      "body": "**Question:** A November 2026 preprint (Siva Raj, with Claude; doi:10.5281/zenodo.24383779) reads the Indus script as early Dravidian, through Old Tamil, and gives readings for 150 signs. A public rebuttal says the same method \"reads\" the seals in Japanese. Does the preprint's method, run through its own gates, tell Tamil from languages with no link to the Indus?\n\n**Lane:** data\n\n**Aletheia link:** Possible new Aletheia case\n\n**What would check it:** The preprint's own language contest and sign-reading gates, rerun with control languages chosen and a pass mark fixed before any control is run. If control languages pass as often as Tamil, the gates do not show the language. If they fail and Tamil passes, the rebuttal does not reach the paper's tests.\n\n**Folder:** `questions/indus-script/`\n\n_Made active by Eugene on 27 November 2026. Facts here are unverified until the protocol sources them._"
+    },
+    "146": {
+      "title": "Can the lab read anything in an unread script?",
+      "body": "**Question:** The lab's script studies so far test other people's decipherments. This one would be an attempt of our own: propose readings for an undeciphered script or record system, and put them through a gate that control languages and shuffled texts must fail.\n\n**Lane:** data\n\n**Aletheia link:** None yet\n\n**What would check it:** The control harness built for the Indus check (wrong languages, shuffled texts, held-back inscriptions), fixed before any reading is scored. A reading counts only if the controls fail the same gate.\n\n**Candidate targets:** Linear A (corpus and controls already in `questions/linear-a/`); the khipus (real duplicate records already found in `questions/khipu/`). Eugene to pick.\n\n**Folder (once active):** to be named with the target.\n\n_Proposed 27 November 2026, to follow the Indus check. Not started: waiting for Eugene to mark it `status:active` and pick the target._"
+    },
+    "149": {
+      "title": "Are microtubules uniquely superradiant among protein assemblies?",
+      "body": "Test whether the room-temperature ultraviolet tryptophan superradiance predicted for microtubules by Babcock, Kurian et al. (2024, J. Phys. Chem. B) and Celardo et al. (2019, NJP) is specific to microtubules, or arises comparably in non-neural filamentous and oligomeric protein assemblies (F-actin, TMV capsid, bacterial flagellin nanotubes, ferritin, RuBisCO, GroEL) and orientation-randomized controls under the same non-Hermitian radiative dipole-dipole Hamiltonian."
+    },
+    "150": {
+      "title": "Does microtubule stabilization consistently delay general anesthesia in rodents?",
+      "body": "Quantitative tolerance-confound audit and random-effects meta-analysis of all published rodent microtubule-stabilizer general anesthesia studies: Khan/Wiest et al. (2024 eNeuro, EpoB rats), Li/Mao/Martyn et al. (2025 BMC Anesthesiology, EpoD/paclitaxel/vinblastine/morphine mice), and Huang/Wiest et al. (2026 Neuropharmacology, EpoB mice), alongside Emerson et al. (2013 tadpoles) and Linganna et al. (2015 clinical charts)."
+    },
+    "151": {
+      "title": "Do chiral intravenous anaesthetics show stereoselective binding to tubulin compared with GABA-A?",
+      "body": "Two-stage stereoselective molecular docking benchmark testing intravenous anaesthetics and chiral enantiomer pairs — (R)- vs (S)-etomidate, (S)- vs (R)-nidradine (from cryo-EM 9YNN), (S)- vs (R)-ketamine, (S)- vs (R)-thiopental, alphaxalone vs delta16-alphaxalone, allopregnanolone vs epiallopregnanolone, and propofol + matched non-anaesthetic decoys — on cryo-EM GABA-A receptors (6X3V, 9YNN, 6X3T) as positive stereoselectivity controls versus alpha/beta-tubulin (1JFF, 4I4T) and unrelated protein controls."
+    },
+    "152": {
+      "title": "How strong is the xenon nuclear-spin anesthesia evidence and how finely tuned is the radical-pair model?",
+      "body": "Quantitative statistical audit of Li et al. (2018 Anesthesiology) — including exact error propagation through the 0.50% isoflurane co-administration denominator (0.22), Bayesian model comparison (nuclear spin vs linear atomic mass vs null), and prospective sample-size power for hyperbaric isoflurane-free 130Xe — paired with an exact quantum spin-dynamics parameter sweep of the Smith, Zadeh Haghighi, Salahub & Simon (2021 Scientific Reports) radical-pair model."
     }
   }
 }

@@ -68,3 +68,8 @@ Each has an issue. Eugene marks the ones to work on `status:active`; nothing els
 | [#143](https://github.com/ejhong/aletheia-lab/issues/143) | Sub-meter sonar hunt for submerged prehistoric stone structures: Lake Huron Alpena–Amberley Ridge and Western Baltic | data | `drowned-walls-submeter` |
 | [#145](https://github.com/ejhong/aletheia-lab/issues/145) | Is the Indus script cracked? | data | `indus-script` |
 | [#146](https://github.com/ejhong/aletheia-lab/issues/146) | Can the lab read anything in an unread script? | data | `script-attempt` |
+| [#149](https://github.com/ejhong/aletheia-lab/issues/149) | Are microtubules uniquely superradiant among protein assemblies? | data | `microtubule-superradiance` |
+| [#150](https://github.com/ejhong/aletheia-lab/issues/150) | Does microtubule stabilization consistently delay general anesthesia in rodents? | data | `epothilone-anesthesia` |
+| [#151](https://github.com/ejhong/aletheia-lab/issues/151) | Do chiral intravenous anaesthetics show stereoselective binding to tubulin compared with GABA-A? | data | `chiral-anesthetics-tubulin` |
+| [#152](https://github.com/ejhong/aletheia-lab/issues/152) | How strong is the xenon nuclear-spin anesthesia evidence and how finely tuned is the radical-pair model? | data | `xenon-spin-anesthesia` |
+

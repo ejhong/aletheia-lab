@@ -222,10 +222,10 @@ def younger_dryas():
 # ---------------------------------------------------------------------------------------------------------------------
 def minds():
     tiles("topic-minds-and-machines", [
-        ("3", "famous lines of argument about minds and machines, written out in Lean 4 and checked line by line", False),
-        ("82", "statements fixed in advance and proved; 68 were read by outside models first, 14 only afterwards", False),
-        ("2 of 3", "arguments where the checker found the one assumption that carries the weight", False),
-        ("All smaller", "than their slogans: each proves something real, and less than is claimed for it", True)])
+        ("9", "finished studies: three formal proofs in Lean 4 and six locked tests of Penrose–Hameroff quantum-anaesthesia claims", False),
+        ("82", "formal statements proved across the three logic arguments — each proves something real, and less than its slogan", False),
+        ("0 of 6", "physical studies that picked out microtubules as a special target for anaesthesia or quantum optics", False),
+        ("One live lead", "xenon nuclear-spin anaesthesia shows a real in-sample shift (BF 169) — unreplicated, confounded by isoflurane, and modelled at NMDA rather than microtubules", True)])
     scorecard("topic-minds-and-machines", "scorecard", "What each study tested and found",
               ["The claim", "What it says", "What we found"], [
         (19, "godel-argument", "Penrose and Gödel", "Gödel's theorem shows that human mathematical insight is not the work of any machine.",
@@ -242,7 +242,19 @@ def minds():
          "Could not tell", "The method cannot pick out any anaesthetic target", "open"),
         (115, "anaesthetics-terahertz", "The vibration in the microtubule protein", "A 2017 calculation found that anaesthetics slow a vibration in the microtubule protein, while look-alike gases that cause no anaesthesia speed it up.",
          "Rebuilt and run on nine targets, the calculation gives that split for egg-white protein and for rings placed at random: it follows the size of the gas molecule. Scored the paper's own way, anaesthetics do stand out on the microtubule protein, but just as much on a known anaesthetic target and on a blood protein.",
-         "Not special to microtubules", "The calculation gives no reason to pick out microtubules", "no")])
+         "Not special to microtubules", "The calculation gives no reason to pick out microtubules", "no"),
+        (149, "microtubule-superradiance", "Ultraviolet superradiance in microtubules", "A 2024 calculation predicted room-temperature ultraviolet superradiance across tryptophan spirals in microtubules as a special quantum-optical architecture.",
+         "The collective effect reproduces on microtubules (172× ordered, 9.1× disordered, +14.8% quantum yield in 1JFF; 69×, 5.0× and +9.3% in cryo-EM 6DPU). But a plant virus beats both microtubules on superradiance at every disorder level (177× / 12.9×), ordinary F-actin gives +62.4% quantum-yield gain, and even a 45-tryptophan GABA-A channel (+18.2%) outscores a 1,040-tryptophan microtubule.",
+         "Not special to microtubules", "A plant virus and F-actin beat both microtubules", "no"),
+        (151, "chiral-anesthetics-tubulin", "Mirror-image intravenous anaesthetics", "Mirror-image anaesthetics like (R)- and (S)-etomidate have identical size and solubility but 10–20× different potency, removing size bias from docking.",
+         "Across 544 AutoDock Vina and Vinardo runs, both scorers redocked native drugs into cryo-EM GABA-A pockets within 0.24–1.01 Å — yet failed the positive-control chirality gate on GABA-A (6X3V, 9YNN), while egg-white lysozyme scored a larger etomidate preference than GABA-A. Tubulin showed no stereoselectivity (3/6 Vina, 2/6 Vinardo) and remained size-biased.",
+         "Could not tell", "Rigid docking cannot resolve chirality even on GABA-A", "open"),
+        (150, "epothilone-anesthesia", "Epothilone microtubule stabilizers in rodents", "A 2024 rat study found that stabilizing microtubules with epothilone B delayed isoflurane unconsciousness by 69 seconds.",
+         "Across all three published rodent epothilone trials, the effect runs in opposite directions (pooled g = −1.70, p = 0.33, I² = 96%). An independent randomized mouse trial (Li 2025) found brain-penetrant epothilone D made mice 23% more sensitive to isoflurane — matching the destabilizer vinblastine — while shifting blood CO₂ and pH. In the 2024 rat paper's own Table 3, the drug-free tolerance group drifted by the same +69 s and +4.5 s/day slope.",
+         "Inconsistent and confounded", "Opposite directions across drugs; tolerance matches the 2024 shift", "no"),
+        (152, "xenon-spin-anesthesia", "Xenon nuclear-spin anaesthesia", "A 2018 mouse study found spin-bearing xenon isotopes were weaker anaesthetics than spin-zero ones, explained by a 2021 quantum radical-pair model.",
+         "The mixed-gas difference is statistically real (p = 1.1×10⁻⁷) and favors a spin step over linear mass (BF 169). But 78% of anaesthesia came from co-administered isoflurane, pure-xenon SDs were left unscaled by 4.55×, and a 0.053% isoflurane drift mimics the gap. Rebuilding the 2021 radical-pair model (which sits in NMDA, not microtubules) shows 0 of 4,500 points survive realistic free-superoxide spin relaxation (T₂ ≤ 1 ns).",
+         "Unreplicated; model blocked", "Real in-sample shift, 4.55× understated SDs, needs 13–116× slower O₂•⁻ relaxation", "open")])
 
 
 def deep_memory():
