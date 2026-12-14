@@ -60,3 +60,5 @@ Every paid run. Stop and ask Eugene before going over a question's budget, or ov
 | 2026-11-23 | gobekli-star-map (#92) | xAI API, `grok-4.7` | 7.30 | Estimate: 80 ranking trials, recognition and tests at $0.086 a request, the cost one test request reported for itself (about 12,900 hidden reasoning tokens at $2 and $6 per million) |
 | 2026-11-27 | indus-script (#145) | Google Gemini API, `gemini-4-neon` | 0.75 | Pre-lock plan review, two rounds (0.32, 0.43) |
 | 2026-11-27 | indus-script (#145) | Google Gemini API, `gemini-4-neon` | 0.64 | Independent replication program, one call |
+| 2026-12-14 | mh370-maldives (#157) | Google Gemini API, `gemini-4-neon` | 0.65 | Pre-lock plan review, round 1; at list price from logged token counts |
+| 2026-12-14 | mh370-maldives (#157) | Google Gemini API, `gemini-4-neon` | 0.70 | Pre-lock plan review, round 2 (narrow); at list price from logged token counts |
