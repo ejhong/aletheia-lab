@@ -62,3 +62,5 @@ Every paid run. Stop and ask Eugene before going over a question's budget, or ov
 | 2026-11-27 | indus-script (#145) | Google Gemini API, `gemini-4-neon` | 0.64 | Independent replication program, one call |
 | 2026-12-14 | mh370-maldives (#157) | Google Gemini API, `gemini-4-neon` | 0.65 | Pre-lock plan review, round 1; at list price from logged token counts |
 | 2026-12-14 | mh370-maldives (#157) | Google Gemini API, `gemini-4-neon` | 0.70 | Pre-lock plan review, round 2 (narrow); at list price from logged token counts |
+| 2026-12-14 | mh370-maldives (#157) | Google Gemini API, `gemini-4-neon` | 0.73 | Independent replication program, first request; at list price from logged token counts |
+| 2026-12-14 | mh370-maldives (#157) | Google Gemini API, `gemini-4-neon` | 0.34 | Replication follow-up (crash report: the timing table has no header line); at list price from logged token counts |

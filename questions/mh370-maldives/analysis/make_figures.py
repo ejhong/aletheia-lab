@@ -13,6 +13,8 @@ import math
 import pathlib
 import sys
 
+import numpy as np
+
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import lib  # noqa: E402
 
@@ -93,16 +95,16 @@ def ring_map(A):
         tip = f"{hh} UTC handshake|timing value {num(meas[when])} µs|ring passes {num(near)} km from Kudahuvadhoo at its nearest"
         o.append(f'<g class="c-mark" tabindex="0" data-tip="{esc(tip)}"><path d="{path}" fill="none" stroke="transparent" '
                  f'stroke-width="12" pointer-events="stroke"/><path class="{"c-line" if late else "c-line-ctx"}" d="{path}"/></g>')
-        # label where the ring crosses 75 E in the south, if visible
-        lab = [(lon, lat) for _, lon, lat in pts if lat < -5 and inside(lon, lat)]
-        if lab:
-            lon, lat = min(lab, key=lambda p: abs(p[0] - (78.0 if late else 70.0)))
-            text = hh[:5] + (" (7th arc)" if when.endswith("00:19:29") else "")
-            o.append(f'<text class="c-label-sm" x="{px(lon) + 5:.1f}" y="{py(lat) + 14:.1f}">{esc(text)}</text>')
+        # one label for the two last rings, outside the 00:19 ring where it crosses 80 E in the south
+        if when.endswith("00:19:29"):
+            lab = [(lon, lat) for _, lon, lat in pts if lat < -5 and inside(lon, lat)]
+            if lab:
+                lon, lat = min(lab, key=lambda p: abs(p[0] - 80.0))
+                o.append(f'<text class="c-label-sm" x="{px(lon) + 6:.1f}" y="{py(lat) + 16:.1f}">00:11 and 00:19 (6th and 7th arcs)</text>')
 
     # the reach disc from Kudahuvadhoo, 00:11 -> 01:46:30
     reach = next(x for x in A["A4"] if x["from_utc"] == "2014-03-08T00:11:00" and x["arrive_utc"] == "01:46:30")
-    D = reach["reach_km"]
+    D = reach["reach_km"]   # the same distance for every end point; drawn around K (P1-P3 are within 40 km of it)
     la, lo = lib.destination(lib.K[0], lib.K[1], [b for b in range(0, 361, 2)], D)
     pts = [(float(x), float(y)) for x, y in zip(lo, la)]
     tip = (f"Within {num(D)} km of Kudahuvadhoo|where the aircraft would have had to be at 00:11 to reach the island by "
@@ -135,7 +137,7 @@ def ring_map(A):
 # ------------------------------------------------------------------ the daily maxima at Diego Garcia and Kaadedhdhoo
 
 def day_bars(S, key, name, title, ylab, cap, target_note):
-    days = S["days_main"]
+    days = {d: r["main"] for d, r in S["days"].items() if "main" in r}
     dates = [d for d in sorted(days) if days[d] and days[d].get(key) is not None]
     vals = [days[d][key] for d in dates]
     W, H, L, B, T = 720, 250, 46, 206, 22
@@ -150,12 +152,12 @@ def day_bars(S, key, name, title, ylab, cap, target_note):
                  f'<text class="c-tick" x="{L - 6}" y="{ly(t) + 4:.1f}" text-anchor="end">{t:g}</text>')
         t *= 10
     o.append(f'<line class="c-zero" x1="{L}" x2="{W - 10}" y1="{B}" y2="{B}"/>')
-    rank = 1 + sum(1 for d, v in zip(dates, vals) if d != "2014-03-08" and v > days["2014-03-08"][key])
+    rank = 1 + sum(1 for d, v in zip(dates, vals) if d != "2014-03-08" and v >= days["2014-03-08"][key])
     for i, (d, v) in enumerate(zip(dates, vals)):
         x = L + i * bw
         on = d == "2014-03-08"
         tm = days[d]["t_D" if key == "S_D" else "t_K"]
-        tip = f"{day_label(d)} 2014|{ylab} {v:.1f} at {hms(tm)} UTC" + (f"|{target_note}, rank {rank} of {len(dates)}" if on else "")
+        tip = f"{day_label(d)} 2014|{v:,.1f} at {hms(tm)} UTC" + (f"|{target_note}: rank {rank} of {len(dates)}" if on else "")
         o.append(f'<g class="c-mark" tabindex="0" data-tip="{esc(tip)}"><rect class="c-hit" x="{x:.1f}" y="{T}" width="{bw:.1f}" height="{B - T}"/>'
                  f'<rect class="c-bar{" is-on" if on else ""}" x="{x + 0.5:.1f}" y="{ly(v):.1f}" width="{max(bw - 1, 1):.1f}" '
                  f'height="{B - ly(v):.1f}" rx="1"/></g>')
@@ -168,9 +170,108 @@ def day_bars(S, key, name, title, ylab, cap, target_note):
     figure(name, title, "\n".join(o), cap)
 
 
+# ------------------------------------------------------------------ 8 March traces: all components, both stations, both times
+
+TRACE_ROWS = [("II.DGAR.10.BH1", "Diego Garcia BH1", 2.0, 5.0, True), ("II.DGAR.10.BH2", "Diego Garcia BH2", 2.0, 5.0, False),
+              ("II.DGAR.10.BHZ", "Diego Garcia BHZ", 2.0, 5.0, False), ("GE.KAAM..BHE", "Kaadedhdhoo BHE", 5.0, 8.0, True),
+              ("GE.KAAM..BHN", "Kaadedhdhoo BHN", 5.0, 8.0, False), ("GE.KAAM..BHZ", "Kaadedhdhoo BHZ", 5.0, 8.0, False)]
+TRACE_TIMES = [(6402.0, "01:46:42, the posted Kaadedhdhoo peak"), (7164.0, "01:59:24, the posted Diego Garcia peak")]
+HALF = 300
+
+
+def traces():
+    index = lib.read_index()
+    W, L, G, top, rh, gap = 720, 150, 26, 40, 44, 12
+    cw = (W - L - G - 8) / 2
+    H = top + len(TRACE_ROWS) * (rh + gap) + 34
+    o = [f'<svg class="chart" viewBox="0 0 {W} {H}" role="img" aria-label="Energy over background on 8 March at all three components '
+         f'of both stations, ten minutes around each marked time" xmlns="http://www.w3.org/2000/svg">']
+    for j, (tc, label) in enumerate(TRACE_TIMES):
+        x0 = L + j * (cw + G)
+        o.append(f'<text class="c-label-sm" x="{x0:.1f}" y="14">{esc(label)}</text>')
+    for i, (cid, name, f1, f2, used) in enumerate(TRACE_ROWS):
+        ch = lib.Channel(cid, "2014-03-08", index)
+        y0 = top + i * (rh + gap)
+        o.append(f'<text class="c-label-sm" x="0" y="{y0 + rh / 2 + 4:.1f}">{esc(name)}</text>'
+                 f'<text class="c-sub" x="0" y="{y0 + rh / 2 + 18:.1f}">{f1:g}–{f2:g} Hz{" · in the claim" if used else ""}</text>')
+        if not ch.ok:
+            o.append(f'<text class="c-sub" x="{L}" y="{y0 + rh / 2:.1f}">no complete record</text>')
+            continue
+        t, snr, _ = lib.snr_single(ch, f1, f2)
+        series = []
+        for tc, _ in TRACE_TIMES:
+            ks = np.arange(tc - HALF, tc + HALF)
+            idx = np.searchsorted(t, np.append(ks, tc + HALF))
+            mx = np.maximum.reduceat(snr, idx)[:-1]   # the largest value in each second; the last segment runs to the end
+            series.append((ks, mx))
+        ymax = max(float(m.max()) for _, m in series)
+        ytop = 10 ** math.ceil(math.log10(ymax)) if ymax > 0 else 1
+        ytop = next(v for v in (ytop / 5, ytop / 2, ytop) if v >= ymax)
+        for j, ((tc, _), (ks, mx)) in enumerate(zip(TRACE_TIMES, series)):
+            x0 = L + j * (cw + G)
+            px = lambda k: x0 + (k - (tc - HALF)) / (2 * HALF) * cw
+            py = lambda v: y0 + rh - v / ytop * rh
+            o.append(f'<line class="c-zero" x1="{x0:.1f}" x2="{x0 + cw:.1f}" y1="{y0 + rh}" y2="{y0 + rh}"/>')
+            o.append(f'<line class="c-onset" x1="{px(tc):.1f}" x2="{px(tc):.1f}" y1="{y0 - 2}" y2="{y0 + rh}" stroke-dasharray="2 3"/>')
+            pts = "L".join(f"{px(k):.1f},{py(v):.1f}" for k, v in zip(ks, mx))
+            o.append(f'<path class="{"c-line" if used else "c-line-ctx"}" style="stroke-width:1.25" d="M{pts}"/>')
+            kmax = int(np.argmax(mx))
+            tip = f"{name}, {f1:g}–{f2:g} Hz|largest {mx[kmax]:.1f} at {hms(ks[kmax])} UTC|ten minutes around {hms(tc)}"
+            o.append(f'<g class="c-mark" tabindex="0" data-tip="{esc(tip)}"><rect class="c-hit" x="{x0:.1f}" y="{y0 - 2}" '
+                     f'width="{cw:.1f}" height="{rh + 4}"/></g>')
+            if j == 0:
+                o.append(f'<text class="c-tick" x="{x0 - 6:.1f}" y="{y0 + 8:.1f}" text-anchor="end">{ytop:g}</text>')
+    yb = top + len(TRACE_ROWS) * (rh + gap) - gap + 16
+    for j, (tc, _) in enumerate(TRACE_TIMES):
+        x0 = L + j * (cw + G)
+        for d, lab, anchor in ((-HALF, "−5 min", "start"), (0, hms(tc), "middle"), (HALF, "+5 min", "end")):
+            o.append(f'<text class="c-tick" x="{x0 + (d + HALF) / (2 * HALF) * cw:.1f}" y="{yb}" text-anchor="{anchor}">{lab}</text>')
+    o.append(f'<text class="c-axis" x="{L}" y="{H - 4}">Energy over the channel\'s typical level, by second; each row on its own scale. Dashed: the posted times.</text>')
+    o.append("</svg>")
+    cap = ("Ten minutes of 8 March around each of the two times in the claim, for all three components of both stations. The "
+           "copper traces are the two channels the claim uses. At 01:59 Diego Garcia's BH1 has a short burst, about 12 times its "
+           "background, which BH2 shows at half the size; on the vertical component it is smaller than a burst two minutes "
+           "earlier. At 01:46 Kaadedhdhoo's BHE peak is the largest of its ten minutes, but only about three times background, "
+           "and the vertical component has two bursts of about five times its background, at 01:42:15 and 01:46:30. "
+           "Hover or focus a panel for its largest value.")
+    figure("traces", "8 March around the two marked times, all components", "\n".join(o), cap)
+
+
+# ------------------------------------------------------------------ verdict block
+
+def verdict(A, S):
+    a4 = A["verdict_basis"]
+    reach = next(x for x in A["A4"] if x["from_utc"] == a4["from_utc"] and x["arrive_utc"] == a4["arrive_utc"])
+    m = S["summary"]["main"]
+    b4 = S["summary"]["b4"]
+    rows = [
+        ("The satellite timing", "Could the aircraft have been near the Maldives at the end?",
+         f"No. To reach Kudahuvadhoo by 01:46, it had to be within {num(reach['reach_km'])} km of it at the 00:11 handshake. "
+         f"The best fit anywhere in that circle is {num(a4['min_abs_residual_us'])} µs off the recorded value: "
+         f"{num(a4['in_sd'])} times the measurement noise.", "is-no", "Incompatible"),
+        ("The Diego Garcia burst", "Was the sound at 01:59 unusual?",
+         f"It is the loudest moment of that morning's four hours in the band the claim uses, as the posts say. But on {m['k_D']} of {m['n_D']} other "
+         f"mornings the loudest moment in the same hours was at least as loud.", "is-no", "Ordinary"),
+        ("The pairing and the nearby recordings", "Does anything else point to a source off the Maldives?",
+         f"Kaadedhdhoo's peak 12½ minutes earlier is matched on {m['k_K']} of {m['n_K']} other days in the same window, and "
+         f"{round(m['L_target'] * 128)} of that morning's 128 windows of the same length held one as large. Neither Kaadedhdhoo's "
+         f"own waterborne arrival nor Minicoy shows anything unusual (p = {b4['KAAM']['p']:.2f} and {b4['MNC']['p']:.2f}); "
+         f"Minicoy's record is broken on most days of the period, so its half of this test could not have passed.",
+         "is-no", "No support"),
+        ("What it cannot show", "Whether the published satellite data are wrong",
+         "The test takes the published values as given. It shows how large an error would have to be, thousands of "
+         "microseconds on the last handshakes, not whether there is one. The posts name no specific error.", "is-open", "Not tested"),
+    ]
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "verdict.html").write_text('<div class="verdict">\n' + "\n".join(
+        f'<div class="verdict-row">\n  <div>\n    <p class="verdict-kicker">{esc(k)}</p>\n    <p class="verdict-text">{esc(t)}</p>\n'
+        f'    <p class="verdict-note">{esc(n)}</p>\n  </div>\n  <p class="verdict-status {c}"><span class="dot" aria-hidden="true"></span>{esc(st)}</p>\n</div>'
+        for k, t, n, c, st in rows) + "\n</div>\n")
+
+
 def tiles(A, S):
     m = S["summary"]["main"]
-    a4 = A["verdict_basis"]
+    a4 = A["verdict_basis"]  # 00:11 -> 01:46:30, smallest over K and P1-P3
     near = next(x for x in A["A3"] if x["time_utc"] == "2014-03-08T00:11:00" and x["height_km"] == 0.0)["min_km"]
     b4 = S["summary"]["b4"]
     with_data = [v for v in b4.values() if v.get("target") is not None]
@@ -178,8 +279,8 @@ def tiles(A, S):
     items = [
         (f"{num(near)} km", "from Kudahuvadhoo to the nearest point of the 00:11 timing ring", False),
         (f"{num(a4['in_sd'])}×", "the timing's measurement noise: the smallest error that would let the aircraft reach Kudahuvadhoo by 01:46", False),
-        (f"{m['p_D'] * m['n_D']:.0f} of {m['n_D']}", "other days whose loudest Diego Garcia burst (00:00–04:00) was at least as strong as 8 March's", False),
-        (f"{hits} of {len(with_data)}", "other stations with anything unusual when the sound should have reached them", False),
+        (f"{m['k_D']} of {m['n_D']}", "other days whose loudest Diego Garcia burst between 00:00 and 04:00 was at least as strong as 8 March's", False),
+        (f"{hits} of {len(with_data)}", "nearby recordings with anything unusual when the waterborne sound should have reached them", False),
     ]
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "tiles.html").write_text('<div class="tiles">\n' + "\n".join(
@@ -195,13 +296,16 @@ def main():
     day_bars(S, "S_D", "dgar", "Loudest burst at Diego Garcia on each day", "largest SNR, Diego Garcia 2–5 Hz",
              f"The loudest burst in the Diego Garcia record (channel BH1, 2–5 Hz) between 00:00 and 04:00 UTC on each day "
              f"from 22 January to 22 April 2014, measured as the short-term energy over the day's typical level. "
-             f"8 March is in colour. Days with gaps are left out.", "8 March")
+             f"8 March is in colour. Days with gaps are left out. Hover or focus a bar for its date, value and time.", "8 March")
     day_bars(S, "S_K", "kaam", "Kaadedhdhoo in the window before each day's Diego Garcia burst",
              "largest SNR, Kaadedhdhoo 5–8 Hz",
-             "For each day, the loudest moment at Kaadedhdhoo (channel BHE, 5–8 Hz) between 680 and 772 seconds before that "
-             "day's loudest Diego Garcia burst: the pairing the claim relies on, repeated on every day. 8 March is in colour.",
+             "For each day, the loudest moment at Kaadedhdhoo (channel BHE, 5–8 Hz) between 680 and 792 seconds before that "
+             "day's loudest Diego Garcia burst: the pairing the claim relies on, repeated on every day. 8 March is in colour. "
+             "Days with gaps at either station are left out. Hover or focus a bar for its date and value.",
              "8 March")
     tiles(A, S)
+    verdict(A, S)
+    traces()
     print("figures written to", OUT)
 
 

@@ -38,8 +38,11 @@ answered "no data" for them.
 | `isc_target.xml` | ISC, as above, 2014-03-08 00:00–04:00, no magnitude limit | no events (HTTP 204) | — |
 | `usgs_target.txt` | `https://earthquake.usgs.gov/fdsnws/event/1/query?format=text&starttime=2014-03-08T00:00:00&endtime=2014-03-08T04:00:00&minlatitude=-30&maxlatitude=30&minlongitude=40&maxlongitude=110` | header only: no events | `6fce51b83f9b0a2caf83c2506ed442bce6e0a48949cd3c9b1dbec45d0b47a9ae` |
 | `emsc_target.txt` | `https://www.seismicportal.eu/fdsnws/event/1/query?format=text&start=2014-03-08T00:00:00&end=2014-03-08T04:00:00&minlat=-30&maxlat=30&minlon=40&maxlon=110` | no events (HTTP 204) | — |
+| `usgs_global_m5.txt` (after the lock, for B0) | `https://earthquake.usgs.gov/fdsnws/event/1/query?format=text&starttime=2014-03-07T22:00:00&endtime=2014-03-08T04:00:00&minmagnitude=5.0` | 1 event | `dbbd28f0870e23788f1d02f6635b638cfb0a6c1e52c2f118b4c4263978208420` |
+| `isc_wide.xml` (after the lock, for B0) | `https://www.isc.ac.uk/fdsnws/event/1/query?starttime=2014-03-07T22:00:00&endtime=2014-03-08T04:00:00&minlatitude=-50&maxlatitude=30&minlongitude=30&maxlongitude=120` | 3 events (QuakeML) | `fd6bc91d9015fa34be4166b066e54c574751cde807d4dc30bdbfb226a207e87e` |
 
-Licences: none stated in the responses.
+The first four were retrieved on 2026-12-14 before the lock; the last two on 2026-12-14 at 22:27 UTC, after it
+(`analysis/b0_catalogs.py`, logged in `analysis/data_files_b0.tsv`). Licences: none stated in the responses.
 
 ## Satellite timing
 

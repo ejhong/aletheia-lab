@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "replication/google/replicate_round1.py", line 1089, in <module>
+    main()
+  File "replication/google/replicate_round1.py", line 1075, in main
+    part_a = run_part_a(points)
+             ^^^^^^^^^^^^^^^^^^
+  File "replication/google/replicate_round1.py", line 251, in run_part_a
+    tables = load_inmarsat_tables(Path("analysis/inmarsat_tables.tsv"))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "replication/google/replicate_round1.py", line 194, in load_inmarsat_tables
+    kind = row["kind"].strip()
+           ~~~^^^^^^^^
+KeyError: 'kind'

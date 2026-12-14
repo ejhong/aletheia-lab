@@ -1,0 +1,854 @@
+{
+ "bias_paper_us": -495679.0,
+ "A1": {
+  "n": 17,
+  "mean_us": -495679.0703020123,
+  "sd_us": 31.094072880615904,
+  "min_us": -495739.6343972149,
+  "max_us": -495640.3634803076,
+  "mean_minus_paper_us": -0.0703020123182796
+ },
+ "A2": [
+  {
+   "point": "K",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T18:25:27",
+   "measured_us": 12520.0,
+   "predicted_us": 5744.6,
+   "residual_us": 6775.4,
+   "residual_sd": 107.5,
+   "sd_us": 63.0
+  },
+  {
+   "point": "K",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T19:41:03",
+   "measured_us": 11500.0,
+   "predicted_us": 5796.9,
+   "residual_us": 5703.1,
+   "residual_sd": 196.7,
+   "sd_us": 29.0
+  },
+  {
+   "point": "K",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T20:41:05",
+   "measured_us": 11740.0,
+   "predicted_us": 5763.0,
+   "residual_us": 5977.0,
+   "residual_sd": 206.1,
+   "sd_us": 29.0
+  },
+  {
+   "point": "K",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T21:41:27",
+   "measured_us": 12780.0,
+   "predicted_us": 5664.4,
+   "residual_us": 7115.6,
+   "residual_sd": 245.4,
+   "sd_us": 29.0
+  },
+  {
+   "point": "K",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T22:41:22",
+   "measured_us": 14540.0,
+   "predicted_us": 5512.6,
+   "residual_us": 9027.4,
+   "residual_sd": 311.3,
+   "sd_us": 29.0
+  },
+  {
+   "point": "K",
+   "height_km": 0.0,
+   "time_utc": "2014-03-08T00:11:00",
+   "measured_us": 18040.0,
+   "predicted_us": 5209.3,
+   "residual_us": 12830.7,
+   "residual_sd": 442.4,
+   "sd_us": 29.0
+  },
+  {
+   "point": "K",
+   "height_km": 0.0,
+   "time_utc": "2014-03-08T00:19:29",
+   "measured_us": 18400.0,
+   "predicted_us": 5177.7,
+   "residual_us": 13222.3,
+   "residual_sd": 209.9,
+   "sd_us": 63.0
+  },
+  {
+   "point": "K",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T18:25:27",
+   "measured_us": 12520.0,
+   "predicted_us": 5674.5,
+   "residual_us": 6845.5,
+   "residual_sd": 108.7,
+   "sd_us": 63.0
+  },
+  {
+   "point": "K",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T19:41:03",
+   "measured_us": 11500.0,
+   "predicted_us": 5726.8,
+   "residual_us": 5773.2,
+   "residual_sd": 199.1,
+   "sd_us": 29.0
+  },
+  {
+   "point": "K",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T20:41:05",
+   "measured_us": 11740.0,
+   "predicted_us": 5692.9,
+   "residual_us": 6047.1,
+   "residual_sd": 208.5,
+   "sd_us": 29.0
+  },
+  {
+   "point": "K",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T21:41:27",
+   "measured_us": 12780.0,
+   "predicted_us": 5594.3,
+   "residual_us": 7185.7,
+   "residual_sd": 247.8,
+   "sd_us": 29.0
+  },
+  {
+   "point": "K",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T22:41:22",
+   "measured_us": 14540.0,
+   "predicted_us": 5442.5,
+   "residual_us": 9097.5,
+   "residual_sd": 313.7,
+   "sd_us": 29.0
+  },
+  {
+   "point": "K",
+   "height_km": 10.668,
+   "time_utc": "2014-03-08T00:11:00",
+   "measured_us": 18040.0,
+   "predicted_us": 5139.3,
+   "residual_us": 12900.7,
+   "residual_sd": 444.9,
+   "sd_us": 29.0
+  },
+  {
+   "point": "K",
+   "height_km": 10.668,
+   "time_utc": "2014-03-08T00:19:29",
+   "measured_us": 18400.0,
+   "predicted_us": 5107.6,
+   "residual_us": 13292.4,
+   "residual_sd": 211.0,
+   "sd_us": 63.0
+  },
+  {
+   "point": "P1",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T18:25:27",
+   "measured_us": 12520.0,
+   "predicted_us": 5721.5,
+   "residual_us": 6798.5,
+   "residual_sd": 107.9,
+   "sd_us": 63.0
+  },
+  {
+   "point": "P1",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T19:41:03",
+   "measured_us": 11500.0,
+   "predicted_us": 5773.7,
+   "residual_us": 5726.3,
+   "residual_sd": 197.5,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P1",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T20:41:05",
+   "measured_us": 11740.0,
+   "predicted_us": 5739.8,
+   "residual_us": 6000.2,
+   "residual_sd": 206.9,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P1",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T21:41:27",
+   "measured_us": 12780.0,
+   "predicted_us": 5641.3,
+   "residual_us": 7138.7,
+   "residual_sd": 246.2,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P1",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T22:41:22",
+   "measured_us": 14540.0,
+   "predicted_us": 5489.6,
+   "residual_us": 9050.4,
+   "residual_sd": 312.1,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P1",
+   "height_km": 0.0,
+   "time_utc": "2014-03-08T00:11:00",
+   "measured_us": 18040.0,
+   "predicted_us": 5186.7,
+   "residual_us": 12853.3,
+   "residual_sd": 443.2,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P1",
+   "height_km": 0.0,
+   "time_utc": "2014-03-08T00:19:29",
+   "measured_us": 18400.0,
+   "predicted_us": 5155.1,
+   "residual_us": 13244.9,
+   "residual_sd": 210.2,
+   "sd_us": 63.0
+  },
+  {
+   "point": "P1",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T18:25:27",
+   "measured_us": 12520.0,
+   "predicted_us": 5651.3,
+   "residual_us": 6868.7,
+   "residual_sd": 109.0,
+   "sd_us": 63.0
+  },
+  {
+   "point": "P1",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T19:41:03",
+   "measured_us": 11500.0,
+   "predicted_us": 5703.5,
+   "residual_us": 5796.5,
+   "residual_sd": 199.9,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P1",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T20:41:05",
+   "measured_us": 11740.0,
+   "predicted_us": 5669.7,
+   "residual_us": 6070.3,
+   "residual_sd": 209.3,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P1",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T21:41:27",
+   "measured_us": 12780.0,
+   "predicted_us": 5571.2,
+   "residual_us": 7208.8,
+   "residual_sd": 248.6,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P1",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T22:41:22",
+   "measured_us": 14540.0,
+   "predicted_us": 5419.5,
+   "residual_us": 9120.5,
+   "residual_sd": 314.5,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P1",
+   "height_km": 10.668,
+   "time_utc": "2014-03-08T00:11:00",
+   "measured_us": 18040.0,
+   "predicted_us": 5116.6,
+   "residual_us": 12923.4,
+   "residual_sd": 445.6,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P1",
+   "height_km": 10.668,
+   "time_utc": "2014-03-08T00:19:29",
+   "measured_us": 18400.0,
+   "predicted_us": 5085.0,
+   "residual_us": 13315.0,
+   "residual_sd": 211.3,
+   "sd_us": 63.0
+  },
+  {
+   "point": "P2",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T18:25:27",
+   "measured_us": 12520.0,
+   "predicted_us": 5703.0,
+   "residual_us": 6817.0,
+   "residual_sd": 108.2,
+   "sd_us": 63.0
+  },
+  {
+   "point": "P2",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T19:41:03",
+   "measured_us": 11500.0,
+   "predicted_us": 5755.1,
+   "residual_us": 5744.9,
+   "residual_sd": 198.1,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P2",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T20:41:05",
+   "measured_us": 11740.0,
+   "predicted_us": 5721.3,
+   "residual_us": 6018.7,
+   "residual_sd": 207.5,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P2",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T21:41:27",
+   "measured_us": 12780.0,
+   "predicted_us": 5622.8,
+   "residual_us": 7157.2,
+   "residual_sd": 246.8,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P2",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T22:41:22",
+   "measured_us": 14540.0,
+   "predicted_us": 5471.3,
+   "residual_us": 9068.7,
+   "residual_sd": 312.7,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P2",
+   "height_km": 0.0,
+   "time_utc": "2014-03-08T00:11:00",
+   "measured_us": 18040.0,
+   "predicted_us": 5168.7,
+   "residual_us": 12871.3,
+   "residual_sd": 443.8,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P2",
+   "height_km": 0.0,
+   "time_utc": "2014-03-08T00:19:29",
+   "measured_us": 18400.0,
+   "predicted_us": 5137.1,
+   "residual_us": 13262.9,
+   "residual_sd": 210.5,
+   "sd_us": 63.0
+  },
+  {
+   "point": "P2",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T18:25:27",
+   "measured_us": 12520.0,
+   "predicted_us": 5632.8,
+   "residual_us": 6887.2,
+   "residual_sd": 109.3,
+   "sd_us": 63.0
+  },
+  {
+   "point": "P2",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T19:41:03",
+   "measured_us": 11500.0,
+   "predicted_us": 5684.9,
+   "residual_us": 5815.1,
+   "residual_sd": 200.5,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P2",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T20:41:05",
+   "measured_us": 11740.0,
+   "predicted_us": 5651.1,
+   "residual_us": 6088.9,
+   "residual_sd": 210.0,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P2",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T21:41:27",
+   "measured_us": 12780.0,
+   "predicted_us": 5552.7,
+   "residual_us": 7227.3,
+   "residual_sd": 249.2,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P2",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T22:41:22",
+   "measured_us": 14540.0,
+   "predicted_us": 5401.2,
+   "residual_us": 9138.8,
+   "residual_sd": 315.1,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P2",
+   "height_km": 10.668,
+   "time_utc": "2014-03-08T00:11:00",
+   "measured_us": 18040.0,
+   "predicted_us": 5098.6,
+   "residual_us": 12941.4,
+   "residual_sd": 446.3,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P2",
+   "height_km": 10.668,
+   "time_utc": "2014-03-08T00:19:29",
+   "measured_us": 18400.0,
+   "predicted_us": 5067.0,
+   "residual_us": 13333.0,
+   "residual_sd": 211.6,
+   "sd_us": 63.0
+  },
+  {
+   "point": "P3",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T18:25:27",
+   "measured_us": 12520.0,
+   "predicted_us": 5704.7,
+   "residual_us": 6815.3,
+   "residual_sd": 108.2,
+   "sd_us": 63.0
+  },
+  {
+   "point": "P3",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T19:41:03",
+   "measured_us": 11500.0,
+   "predicted_us": 5756.8,
+   "residual_us": 5743.2,
+   "residual_sd": 198.0,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P3",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T20:41:05",
+   "measured_us": 11740.0,
+   "predicted_us": 5723.0,
+   "residual_us": 6017.0,
+   "residual_sd": 207.5,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P3",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T21:41:27",
+   "measured_us": 12780.0,
+   "predicted_us": 5624.6,
+   "residual_us": 7155.4,
+   "residual_sd": 246.7,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P3",
+   "height_km": 0.0,
+   "time_utc": "2014-03-07T22:41:22",
+   "measured_us": 14540.0,
+   "predicted_us": 5473.2,
+   "residual_us": 9066.8,
+   "residual_sd": 312.6,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P3",
+   "height_km": 0.0,
+   "time_utc": "2014-03-08T00:11:00",
+   "measured_us": 18040.0,
+   "predicted_us": 5170.8,
+   "residual_us": 12869.2,
+   "residual_sd": 443.8,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P3",
+   "height_km": 0.0,
+   "time_utc": "2014-03-08T00:19:29",
+   "measured_us": 18400.0,
+   "predicted_us": 5139.3,
+   "residual_us": 13260.7,
+   "residual_sd": 210.5,
+   "sd_us": 63.0
+  },
+  {
+   "point": "P3",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T18:25:27",
+   "measured_us": 12520.0,
+   "predicted_us": 5634.5,
+   "residual_us": 6885.5,
+   "residual_sd": 109.3,
+   "sd_us": 63.0
+  },
+  {
+   "point": "P3",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T19:41:03",
+   "measured_us": 11500.0,
+   "predicted_us": 5686.6,
+   "residual_us": 5813.4,
+   "residual_sd": 200.5,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P3",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T20:41:05",
+   "measured_us": 11740.0,
+   "predicted_us": 5652.8,
+   "residual_us": 6087.2,
+   "residual_sd": 209.9,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P3",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T21:41:27",
+   "measured_us": 12780.0,
+   "predicted_us": 5554.4,
+   "residual_us": 7225.6,
+   "residual_sd": 249.2,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P3",
+   "height_km": 10.668,
+   "time_utc": "2014-03-07T22:41:22",
+   "measured_us": 14540.0,
+   "predicted_us": 5403.1,
+   "residual_us": 9136.9,
+   "residual_sd": 315.1,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P3",
+   "height_km": 10.668,
+   "time_utc": "2014-03-08T00:11:00",
+   "measured_us": 18040.0,
+   "predicted_us": 5100.7,
+   "residual_us": 12939.3,
+   "residual_sd": 446.2,
+   "sd_us": 29.0
+  },
+  {
+   "point": "P3",
+   "height_km": 10.668,
+   "time_utc": "2014-03-08T00:19:29",
+   "measured_us": 18400.0,
+   "predicted_us": 5069.2,
+   "residual_us": 13330.8,
+   "residual_sd": 211.6,
+   "sd_us": 63.0
+  }
+ ],
+ "A3": [
+  {
+   "time_utc": "2014-03-07T18:25:27",
+   "height_km": 0.0,
+   "min_km": 2576.0,
+   "bearing_deg": 80.5,
+   "lat": 6.18302410736297,
+   "lon": 95.86536113070997,
+   "bearings_without_crossing": 0,
+   "speed_needed_kmh": {
+    "01:15:00": 377.4,
+    "01:46:30": 350.4
+   }
+  },
+  {
+   "time_utc": "2014-03-07T18:25:27",
+   "height_km": 10.668,
+   "min_km": 2590.0,
+   "bearing_deg": 80.5,
+   "lat": 6.199883180440162,
+   "lon": 95.99086436228549,
+   "bearings_without_crossing": 0,
+   "speed_needed_kmh": {
+    "01:15:00": 379.4,
+    "01:46:30": 352.3
+   }
+  },
+  {
+   "time_utc": "2014-03-07T19:41:03",
+   "height_km": 0.0,
+   "min_km": 2298.0,
+   "bearing_deg": 81.5,
+   "lat": 5.4923553019963585,
+   "lon": 93.42111916613305,
+   "bearings_without_crossing": 0,
+   "speed_needed_kmh": {
+    "01:15:00": 412.9,
+    "01:46:30": 377.3
+   }
+  },
+  {
+   "time_utc": "2014-03-07T19:41:03",
+   "height_km": 10.668,
+   "min_km": 2314.0,
+   "bearing_deg": 81.0,
+   "lat": 5.686149878884245,
+   "lon": 93.54208852088811,
+   "bearings_without_crossing": 0,
+   "speed_needed_kmh": {
+    "01:15:00": 415.8,
+    "01:46:30": 379.9
+   }
+  },
+  {
+   "time_utc": "2014-03-07T20:41:05",
+   "height_km": 0.0,
+   "min_km": 2369.0,
+   "bearing_deg": 82.0,
+   "lat": 5.389668674648992,
+   "lon": 94.07923253309423,
+   "bearings_without_crossing": 0,
+   "speed_needed_kmh": {
+    "01:15:00": 518.9,
+    "01:46:30": 465.4
+   }
+  },
+  {
+   "time_utc": "2014-03-07T20:41:05",
+   "height_km": 10.668,
+   "min_km": 2385.0,
+   "bearing_deg": 80.5,
+   "lat": 5.950113128230411,
+   "lon": 94.1539345391767,
+   "bearings_without_crossing": 0,
+   "speed_needed_kmh": {
+    "01:15:00": 522.4,
+    "01:46:30": 468.5
+   }
+  },
+  {
+   "time_utc": "2014-03-07T21:41:27",
+   "height_km": 0.0,
+   "min_km": 2655.0,
+   "bearing_deg": 81.0,
+   "lat": 6.077066225954223,
+   "lon": 96.59986446906942,
+   "bearings_without_crossing": 0,
+   "speed_needed_kmh": {
+    "01:15:00": 746.0,
+    "01:46:30": 650.1
+   }
+  },
+  {
+   "time_utc": "2014-03-07T21:41:27",
+   "height_km": 10.668,
+   "min_km": 2669.0,
+   "bearing_deg": 80.0,
+   "lat": 6.49595001052893,
+   "lon": 96.67128943733121,
+   "bearings_without_crossing": 0,
+   "speed_needed_kmh": {
+    "01:15:00": 749.9,
+    "01:46:30": 653.5
+   }
+  },
+  {
+   "time_utc": "2014-03-07T22:41:22",
+   "height_km": 0.0,
+   "min_km": 3097.0,
+   "bearing_deg": 78.0,
+   "lat": 7.945586266747128,
+   "lon": 100.3715499639095,
+   "bearings_without_crossing": 0,
+   "speed_needed_kmh": {
+    "01:15:00": 1209.5,
+    "01:46:30": 1003.7
+   }
+  },
+  {
+   "time_utc": "2014-03-07T22:41:22",
+   "height_km": 10.668,
+   "min_km": 3109.0,
+   "bearing_deg": 77.5,
+   "lat": 8.19434241429043,
+   "lon": 100.43950887857909,
+   "bearings_without_crossing": 0,
+   "speed_needed_kmh": {
+    "01:15:00": 1214.2,
+    "01:46:30": 1007.6
+   }
+  },
+  {
+   "time_utc": "2014-03-08T00:11:00",
+   "height_km": 0.0,
+   "min_km": 3876.0,
+   "bearing_deg": 74.0,
+   "lat": 11.280218822402754,
+   "lon": 106.96460369476029,
+   "bearings_without_crossing": 0,
+   "speed_needed_kmh": {
+    "01:15:00": 3633.8,
+    "01:46:30": 2435.2
+   }
+  },
+  {
+   "time_utc": "2014-03-08T00:11:00",
+   "height_km": 10.668,
+   "min_km": 3884.0,
+   "bearing_deg": 76.0,
+   "lat": 10.170279168922223,
+   "lon": 107.25625002831987,
+   "bearings_without_crossing": 0,
+   "speed_needed_kmh": {
+    "01:15:00": 3641.2,
+    "01:46:30": 2440.2
+   }
+  },
+  {
+   "time_utc": "2014-03-08T00:19:29",
+   "height_km": 0.0,
+   "min_km": 3950.0,
+   "bearing_deg": 75.0,
+   "lat": 10.844714879289338,
+   "lon": 107.74414605537083,
+   "bearings_without_crossing": 0,
+   "speed_needed_kmh": {
+    "01:15:00": 4269.0,
+    "01:46:30": 2723.6
+   }
+  },
+  {
+   "time_utc": "2014-03-08T00:19:29",
+   "height_km": 10.668,
+   "min_km": 3959.0,
+   "bearing_deg": 74.0,
+   "lat": 11.430979630259655,
+   "lon": 107.71025448854175,
+   "bearings_without_crossing": 0,
+   "speed_needed_kmh": {
+    "01:15:00": 4278.7,
+    "01:46:30": 2729.8
+   }
+  }
+ ],
+ "A4": [
+  {
+   "from_utc": "2014-03-08T00:11:00",
+   "arrive_utc": "01:15:00",
+   "end_point": "K",
+   "min_abs_residual_us": 10890.726637647662,
+   "in_sd": 375.54229784991935,
+   "bearing_deg": 76.5,
+   "distance_km": 1066.6666666666667,
+   "height_km": 0.0,
+   "lat": 4.865157742366743,
+   "lon": 82.25278754384487,
+   "reach_km": 1066.6666666666667,
+   "by_end_point_us": {
+    "K": 10890.726637647662,
+    "P1": 10937.549664468737,
+    "P2": 10975.331304610881,
+    "P3": 10970.854644132662
+   },
+   "with_our_bias_us": 10890.79693965998,
+   "change_with_our_bias_us": 0.0703020123182796,
+   "verdict_rule": "incompatible"
+  },
+  {
+   "from_utc": "2014-03-08T00:11:00",
+   "arrive_utc": "01:46:30",
+   "end_point": "K",
+   "min_abs_residual_us": 9455.520847028994,
+   "in_sd": 326.0524430009998,
+   "bearing_deg": 76.5,
+   "distance_km": 1591.6666666666667,
+   "height_km": 0.0,
+   "lat": 5.901002357524616,
+   "lon": 86.8796782164593,
+   "reach_km": 1591.6666666666667,
+   "by_end_point_us": {
+    "K": 9455.520847028994,
+    "P1": 9513.598871584632,
+    "P2": 9560.55492731242,
+    "P3": 9555.003998520784
+   },
+   "with_our_bias_us": 9455.591149041313,
+   "change_with_our_bias_us": 0.0703020123182796,
+   "verdict_rule": "incompatible"
+  },
+  {
+   "from_utc": "2014-03-08T00:19:29",
+   "arrive_utc": "01:15:00",
+   "end_point": "K",
+   "min_abs_residual_us": 11614.16485217854,
+   "in_sd": 184.351823050453,
+   "bearing_deg": 76.0,
+   "distance_km": 925.2777777777778,
+   "height_km": 0.0,
+   "lat": 4.65096529244363,
+   "lon": 80.9926704235827,
+   "reach_km": 925.2777777777778,
+   "by_end_point_us": {
+    "K": 11614.16485217854,
+    "P1": 11657.745671301964,
+    "P2": 11692.88640688808,
+    "P3": 11688.67571632174
+   },
+   "with_our_bias_us": 11614.235154190857,
+   "change_with_our_bias_us": 0.0703020123182796,
+   "verdict_rule": "incompatible"
+  },
+  {
+   "from_utc": "2014-03-08T00:19:29",
+   "arrive_utc": "01:46:30",
+   "end_point": "K",
+   "min_abs_residual_us": 10260.850966021128,
+   "in_sd": 162.8706502543036,
+   "bearing_deg": 76.0,
+   "distance_km": 1450.2777777777778,
+   "height_km": 0.0,
+   "lat": 5.735550193834191,
+   "lon": 85.60686946812393,
+   "reach_km": 1450.2777777777778,
+   "by_end_point_us": {
+    "K": 10260.850966021128,
+    "P1": 10315.786421259167,
+    "P2": 10360.18206615065,
+    "P3": 10354.866188691463
+   },
+   "with_our_bias_us": 10260.921268033446,
+   "change_with_our_bias_us": 0.0703020123182796,
+   "verdict_rule": "incompatible"
+  }
+ ],
+ "verdict": "incompatible",
+ "verdict_basis": {
+  "from_utc": "2014-03-08T00:11:00",
+  "arrive_utc": "01:46:30",
+  "min_abs_residual_us": 9455.520847028994,
+  "in_sd": 326.0524430009998
+ }
+}

@@ -37,7 +37,8 @@ Station coordinates (degrees, from the stations' metadata):
 | HALK | 6.0877 | 80.6806 |
 | MALK | 8.39682 | 80.54254 |
 
-**`analysis/inmarsat_tables.tsv`**: tab-separated, UTF-8. Lines starting with `#` are comments. Columns:
+**`analysis/inmarsat_tables.tsv`**: tab-separated, UTF-8. Lines starting with `#` are comments. There is no header
+line: every other line has these ten fields, in this order:
 `kind	time_utc	x	y	z	vx	vy	vz	bto_us	note`; unused cells are empty.
 
 - `terminal` rows: `time_utc` holds the name (`GES_Perth`, `AES_KLIA`); x, y, z are its ECEF position in km.

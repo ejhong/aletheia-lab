@@ -60,3 +60,30 @@ Next: pre-lock review by Google's model, then the lock.
 - A last plumbing run showed the periodicity statistic as written is high on ordinary days (0.5–0.7). Replaced
   before the lock with the largest autocorrelation after its first fall below zero (0–0.18 on the same days).
 - Nothing about 8 March has been computed. Next: commit, lock, run.
+
+## 2026-12-14: lock, run, replication (Claude Opus 5.5; replicator Google gemini-4-neon)
+
+- Locked at 22:26 UTC (commit `42363d7`, protocol SHA-256 `8f2573e7…`), pushed.
+- Part A stopped on its first read of the timing table: 24 rows had one empty field too many. Fixed and recorded in
+  `amendments.md` before Part A ran; no number changed. Part A: the calibration reproduces Inmarsat's bias to 0.07
+  µs; the smallest residual reachable from Kudahuvadhoo or the trial points, 00:11 → 01:46:30, is 9,456 µs (326
+  standard deviations). Incompatible. (The pre-lock hand estimate, 12,800 µs at Kudahuvadhoo itself, matched A2:
+  12,831 µs.)
+- Part B, all 91 days: the Diego Garcia maximum is at 01:59:17 and the Kaadedhdhoo window maximum at 01:46:42, so
+  the claimed signal is the one tested. V1 ordinary (64 of 87 days at least as loud), V2 no better than chance, V3
+  not corroborated. Overall: no support. Variants (c) to (g) and every reported check point the same way.
+- B0: the two wider catalogues were downloaded after the lock as planned; no catalogued event predicts an arrival
+  within 5 minutes of either marked time.
+- Replication: the request had asked for variants (a) to (e); corrected to (a) and (b), as the plan's Replication
+  section says, before sending. Round 1 stopped because our format notes did not say the timing table has no header
+  line; notes corrected and the traceback sent with that one sentence. Round 2 agrees on every compared value.
+- Found after the result: Minicoy's record is stuck or spiking on 24 of its 37 days (raw swings of 25–33 million
+  counts against at most 330,000 on the other 13). Four of the six days that beat 8 March there are broken days with
+  values in the billions, so its half of V3 could not have passed; on its 12 sound baseline days 8 March is beaten
+  twice (p 0.23). Diego Garcia, Kaadedhdhoo and the Sri Lankan stations show nothing like it. Reported in RESULTS.md
+  as exploratory (`explore/minicoy-health/`). No verdict changes.
+- A bug in the first draft of the trace figure (the last second of each window took the rest of the day's maximum)
+  was found while checking its caption and fixed. Figures only.
+- Pronouns: the posts do not state the author's, so the results and the site page refer to "the author" or "the
+  posts". The locked protocol says "he"; it cannot be edited.
+- No topic page: this is the lab's only question on MH370 and it does not belong to an existing topic.

@@ -26,10 +26,11 @@ Write one self-contained Python 3.12 program (numpy and scipy allowed, nothing e
 exactly as the protocol states, from the standard tables described in the format notes.
 
 - Usage: `python replicate.py OUTDIR`, run from the folder `questions/mh370-maldives/`.
-- Do everything under "Method" that starts from the standard tables: Part A (A1 to A4 and its verdict) and Part B \
-(B1 to B5, the verdicts, and variants (a) to (e) under "Reported alongside").
-- Do not reproduce the download, the conversion to standard tables (step 1 is already done), B0, the injection \
-test, the real-earthquake list or any figure.
+- Do what the protocol's "Replication" section lists: Part A (A1 to A4 and its verdict) and Part B (B1 to B5 with \
+detector variants (a) and (b), and the verdicts).
+- Do not reproduce the download, the conversion to standard tables (step 1 is already done), B0, anything under \
+"Reported alongside" (variants (c) to (g), the stations across the atoll chain, the crustal check, the controls, \
+the burst shapes, the injection test, the real-earthquake list) or any figure.
 - Where the protocol is ambiguous, make a choice and list every such choice in a comment block at the top.
 - Do not print or use anything that is not in the protocol or the format notes.
 - Reply with the program in a single ```python fenced block and nothing else.
