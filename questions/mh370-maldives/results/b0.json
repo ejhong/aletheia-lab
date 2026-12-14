@@ -1,0 +1,96 @@
+{
+ "counts": {
+  "usgs_target.txt": 0,
+  "isc_target.xml": "no events (no data returned)",
+  "emsc_target.txt": "no events (no data returned)",
+  "usgs_global_m5.txt": 1,
+  "isc_wide.xml": 3
+ },
+ "events": [
+  {
+   "time": "2014-03-08T03:37:52.510000",
+   "lat": -4.2194,
+   "lon": 133.6963,
+   "depth_km": 9.96,
+   "mag": 5.2,
+   "where": "187 km NE of Tual, Indonesia",
+   "source": "usgs_global_m5.txt",
+   "DGAR": {
+    "distance_km": 6780,
+    "P_arrival": "2014-03-08T03:48:05",
+    "water_arrival": "2014-03-08T04:54:13",
+    "flag": false
+   },
+   "KAAM": {
+    "distance_km": 6764,
+    "P_arrival": "2014-03-08T03:48:04",
+    "water_arrival": "2014-03-08T04:54:02",
+    "flag": false
+   }
+  },
+  {
+   "time": "2014-03-07T23:07:54.440000",
+   "lat": -20.3681,
+   "lon": 66.6171,
+   "depth_km": 0.0,
+   "mag": 3.7,
+   "where": "Mauritius-Reunion region",
+   "source": "isc_wide.xml",
+   "DGAR": {
+    "distance_km": 1572,
+    "P_arrival": "2014-03-07T23:11:15",
+    "water_arrival": "2014-03-07T23:25:36",
+    "flag": false
+   },
+   "KAAM": {
+    "distance_km": 2421,
+    "P_arrival": "2014-03-07T23:12:47",
+    "water_arrival": "2014-03-07T23:35:10",
+    "flag": false
+   }
+  },
+  {
+   "time": "2014-03-07T23:12:53.670000",
+   "lat": 28.8563,
+   "lon": 68.7385,
+   "depth_km": 0.0,
+   "mag": 3.6,
+   "where": "Pakistan",
+   "source": "isc_wide.xml",
+   "DGAR": {
+    "distance_km": 4052,
+    "P_arrival": "2014-03-07T23:20:00",
+    "water_arrival": "2014-03-07T23:58:31",
+    "flag": false
+   },
+   "KAAM": {
+    "distance_km": 3186,
+    "P_arrival": "2014-03-07T23:18:51",
+    "water_arrival": "2014-03-07T23:48:46",
+    "flag": false
+   }
+  },
+  {
+   "time": "2014-03-07T23:52:17.620000",
+   "lat": -9.5511,
+   "lon": 108.4208,
+   "depth_km": 27.0,
+   "mag": 4.04,
+   "where": "South of Jawa",
+   "source": "isc_wide.xml",
+   "DGAR": {
+    "distance_km": 3961,
+    "P_arrival": "2014-03-07T23:59:12",
+    "water_arrival": "2014-03-08T00:36:54",
+    "flag": false
+   },
+   "KAAM": {
+    "distance_km": 4077,
+    "P_arrival": "2014-03-07T23:59:21",
+    "water_arrival": "2014-03-08T00:38:12",
+    "flag": false
+   }
+  }
+ ],
+ "flagged": []
+}

@@ -1,0 +1,8 @@
+{
+ "vendor": "google",
+ "model": "gemini-4-neon",
+ "utc": "2026-12-14T22:08:33.883734+00:00",
+ "input_tokens": 6128,
+ "output_tokens": 41960,
+ "cost_usd_list_price": 0.6478
+}

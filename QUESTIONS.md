@@ -73,3 +73,4 @@ Each has an issue. Eugene marks the ones to work on `status:active`; nothing els
 | [#151](https://github.com/ejhong/aletheia-lab/issues/151) | Do chiral intravenous anaesthetics show stereoselective binding to tubulin compared with GABA-A? | data | `chiral-anesthetics-tubulin` |
 | [#152](https://github.com/ejhong/aletheia-lab/issues/152) | How strong is the xenon nuclear-spin anesthesia evidence and how finely tuned is the radical-pair model? | data | `xenon-spin-anesthesia` |
 
+| [#157](https://github.com/ejhong/aletheia-lab/issues/157) | Did MH370 end off the Maldives? Testing a seismic claim and the satellite timing | data | `mh370-maldives` |
